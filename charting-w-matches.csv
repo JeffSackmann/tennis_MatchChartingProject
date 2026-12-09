@@ -1,20 +1,97 @@
 match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,Surface,Umpire,Best of,Final TB?,Charted by
+20261129-W-ITF_Trnava-F-Elizara_Yaneva-Suzan_Lamens,Elizara Yaneva,Suzan Lamens,R,R,20261129,ITF Trnava,F,,,Hard,,3,1,Isaac
+20261128-W-ITF_Trnava-SF-Elizara_Yaneva-Greet_Minnen,Elizara Yaneva,Greet Minnen,R,R,20261128,ITF Trnava,SF,,,Hard,,3,1,Isaac
+20261128-W-ITF_Trnava-SF-Aliona_Falei-Suzan_Lamens,Aliona Falei,Suzan Lamens,R,R,20261128,ITF Trnava,SF,,,Hard,,3,1,Isaac
+20261127-W-ITF_Trnava-QF-Aliona_Falei-Clervie_Ngounoue,Aliona Falei,Clervie Ngounoue,R,R,20261127,ITF Trnava,QF,,,Hard,,3,1,Isaac
+20261126-W-ITF_Trnava-R16-Elizara_Yaneva-Beatrise_Zeltina,Elizara Yaneva,Beatrise Zeltina,R,R,20261126,ITF Trnava,R16,,,Hard,,3,1,Isaac
+20261126-W-ITF_Trnava-R16-Barbora_Palicova-Clervie_Ngounoue,Barbora Palicova,Clervie Ngounoue,R,R,20261126,ITF Trnava,R16,,,Hard,,3,1,Isaac
+20261125-W-ITF_Trnava-R32-Silvia_Husarova-Katarina_Zavatska,Silvia Husarova,Katarina Zavatska,R,R,20261125,ITF Trnava,R32,,,Hard,,3,1,Isaac
+20261125-W-ITF_Trnava-R32-Linda_Klimovicova-Jana_Kovackova,Linda Klimovicova,Jana Kovackova,R,R,20261125,ITF Trnava,R32,,,Hard,,3,1,Isaac
+20261124-W-ITF_Trnava-Q2-Amelia_Paszun-Aneta_Laboutkova,Amelia Paszun,Aneta Laboutkova,R,L,20261124,ITF Trnava,Q2,,,Hard,,3,1,Isaac
+20261123-W-ITF_Trnava-Q1-Dunja_Maric-Amelia_Paszun,Dunja Maric,Amelia Paszun,R,R,20261123,ITF Trnava,Q1,,,Hard,,3,1,Isaac
+20261123-W-ITF_Trnava-Q1-Dalayna_Hewitt-Mia_Chudejova,Dalayna Hewitt,Mia Chudejova,R,R,20261123,ITF Trnava,Q1,,,Hard,,3,1,Isaac
+20261121-W-ITF_Trnava-SF-Elizara_Yaneva-Emily_Appleton,Elizara Yaneva,Emily Appleton,R,R,20261121,ITF Trnava,SF,,,Hard,,3,1,Isaac
+20261115-W-Indian_Wells_Finals-F-Elina_Svitolina-Mirra_Andreeva,Elina Svitolina,Mirra Andreeva,R,R,20261115,Indian Wells Finals,F,12:00 PM,2,Hard,Julie Kjendlie,3,1,stard54
+20261114-W-Indian_Wells_Finals-SF-Mirra_Andreeva-Jessica_Pegula,Mirra Andreeva,Jessica Pegula,R,R,20261114,Indian Wells Finals,SF,12:00 PM,2,Hard,,3,1,stard54
+20261114-W-Indian_Wells_Finals-SF-Elina_Svitolina-Linda_Noskova,Elina Svitolina,Linda Noskova,R,R,20261114,Indian Wells Finals,SF,12:00 PM,2,Hard,,3,1,stard54
+20261113-W-Indian_Wells_Finals-RR-Diana_Shnaider-Mirra_Andreeva,Diana Shnaider,Mirra Andreeva,L,R,20261113,Indian Wells Finals,RR,12:00 PM,2,Hard,,3,1,stard54
+20261112-W-Indian_Wells_Finals-RR-Jessica_Pegula-Linda_Noskova,Jessica Pegula,Linda Noskova,R,R,20261112,Indian Wells Finals,RR,,,Hard,,3,1,Isaac
+20261111-W-Indian_Wells_Finals-RR-Aryna_Sabalenka-Mirra_Andreeva,Aryna Sabalenka,Mirra Andreeva,R,R,20261111,Indian Wells Finals,RR,,2,Hard,,3,1,stard54
+20261110-W-Indian_Wells_Finals-RR-Coco_Gauff-Linda_Noskova,Coco Gauff,Linda Noskova,R,R,20261110,Indian Wells Finals,RR,,,Hard,,3,1,Isaac
+20261109-W-Indian_Wells_Finals-RR-Elina_Svitolina-Mirra_Andreeva,Elina Svitolina,Mirra Andreeva,R,R,20261109,Indian Wells Finals,RR,1:30 PM,2,Hard,,3,1,stard54
+20261109-W-Indian_Wells_Finals-RR-Aryna_Sabalenka-Karolina_Muchova,Aryna Sabalenka,Karolina Muchova,R,R,20261109,Indian Wells Finals,RR,12:00 PM,2,Hard,,3,1,stard54
+20261108-W-Indian_Wells_Finals-RR-Marta_Kostyuk-Linda_Noskova,Marta Kostyuk,Linda Noskova,R,R,20261108,Indian Wells Finals,RR,12:00 PM,,Hard,,3,1,stard54
+20261108-W-Indian_Wells_Finals-RR-Coco_Gauff-Jessica_Pegula,Coco Gauff,Jessica Pegula,R,R,20261108,Indian Wells Finals,RR,1:00 PM,,Hard,,3,1,stard54
+20261108-W-ITF_Huamantla-F-Diletta_Cherubini-Malaika_Rapolu,Diletta Cherubini,Malaika Rapolu,R,R,20261108,ITF Huamantla,F,,,Hard,,3,1,Isaac
+20261107-W-Luanda-SF-Noma_Noha_Akugue-Sofya_Lansere,Noma Noha Akugue,Sofya Lansere,L,R,20261107,Luanda,SF,,,Hard,,3,1,stard54
+20261031-W-Guangzhou-SF-Xinran_Sun-Harriet_Dart,Xinran Sun,Harriet Dart,R,R,20261031,Guangzhou,SF,4:00 PM,Centre,Hard,Yamila Halle,3,1,lilacaramels
+20261030-W-Guangzhou-QF-Claire_Liu-Xinran_Sun,Claire Liu,Xinran Sun,R,R,20261030,Guangzhou,QF,6:00 PM,Centre,Hard,Yamila Halle,3,1,lilacaramels
+20261029-W-Guangzhou-R16-Xinran_Sun-Maria_Timofeeva,Xinran Sun,Maria Timofeeva,R,R,20261029,Guangzhou,R16,2:20 PM,Centre,Hard,Marta Mrozinska,3,1,lilacaramels
+20261027-W-Guangzhou-R32-Xinran_Sun-Mananchaya_Sawangkaew,Xinran Sun,Mananchaya Sawangkaew,R,R,20261027,Guangzhou,R32,7:45 PM,Centre,Hard,Yamila Halle,3,1,lilacaramels
+20261025-W-Osaka-F-Ashlyn_Krueger-Katerina_Siniakova,Ashlyn Krueger,Katerina Siniakova,R,R,20261025,Osaka,F,1:35 PM,Centre,Hard,Adelka Cinko,3,1,lilacaramels
+20261025-W-Ningbo-F-Leylah_Fernandez-Elena_Rybakina,Leylah Fernandez,Elena Rybakina,L,R,20261025,Ningbo,F,5:30 PM,Centre,Hard,Marija Cicak,3,1,lilacaramels
+20261025-W-Junior_Tour_Finals-F-Xinran_Sun-Anna_Pushkareva,Xinran Sun,Anna Pushkareva,R,R,20261025,Junior Tour Finals,F,2:30 PM,Centre,Hard,Vladlena Samenkova,3,1,lilacaramels
+20261024-W-Junior_Tour_Finals-SF-Xinran_Sun-Jana_Kovackova,Xinran Sun,Jana Kovackova,R,R,20261024,Junior Tour Finals,SF,1:00 PM,Centre,Hard,Akram,3,1,lilacaramels
+20261023-W-Junior_Tour_Finals-RR-Xinran_Sun-Ksenia_Efremova,Xinran Sun,Ksenia Efremova,R,R,20261023,Junior Tour Finals,RR,1:00 PM,Centre,Hard,Syed Akram Javeed,3,1,lilacaramels
+20261022-W-Junior_Tour_Finals-RR-Xinran_Sun-Anna_Pushkareva,Xinran Sun,Anna Pushkareva,R,R,20261022,Junior Tour Finals,RR,1:30 PM,2,Hard,,3,1,lilacaramels
+20261021-W-Junior_Tour_Finals-RR-Xinran_Sun-Anastasija_Cvetkovic,Xinran Sun,Anastasija Cvetkovic,R,R,20261021,Junior Tour Finals,RR,1:00 PM,Centre,Hard,,3,1,lilacaramels
+20261020-W-Ningbo-R32-Jasmine_Paolini-Anhelina_Kalinina,Jasmine Paolini,Anhelina Kalinina,R,R,20261020,Ningbo,R32,4:00 PM,Center,Hard,Yuliya Ignatchenko,3,1,lilacaramels
+20261018-W-Wuhan-F-Sonay_Kartal-Maja_Chwalinska,Sonay Kartal,Maja Chwalinska,R,L,20261018,Wuhan,F,18:40,Center Court,Hard,Juan Zhang,3,1,Zindaras
+20261018-W-Rovereto-F-Dominika_Salkova-Bianca_Andreescu,Dominika Salkova,Bianca Andreescu,R,R,20261018,Rovereto,F,14:10,,Hard,,3,1,Zindaras
+20261016-W-Wuhan-QF-Maria_Sakkari-Maja_Chwalinska,Maria Sakkari,Maja Chwalinska,R,L,20261016,Wuhan,QF,3:40 PM,Center Court,Hard,Pierre Bacchi,3,1,Carrie
+20261015-W-Wuhan-R16-Sonay_Kartal-Jasmine_Paolini,Sonay Kartal,Jasmine Paolini,R,R,20261015,Wuhan,R16,6:00 PM,Dongfeng Voyah Center,Hard,Nikola Svarova,3,1,lilacaramels
+20261015-W-Wuhan-R16-Iva_Jovic-Maja_Chwalinska,Iva Jovic,Maja Chwalinska,R,L,20261015,Wuhan,R16,2:30 PM,2,Hard,Juan Zhang,3,1,Carrie
+20261014-W-Wuhan-R32-Marie_Bouzkova-Maja_Chwalinska,Marie Bouzkova,Maja Chwalinska,R,L,20261014,Wuhan,R32,11:10 AM,3,Hard,Martina Baldi,3,1,Carrie
+20261013-W-Wuhan-R64-Maja_Chwalinska-Mayar_Sherif,Maja Chwalinska,Mayar Sherif,L,R,20261013,Wuhan,R64,1:15 PM,Court 3,Hard,Ettore Russo,3,1,Carrie
+20261012-W-Wuhan-R64-Xin_Yu_Wang-Xiyu_Wang,Xin Yu Wang,Xiyu Wang,R,L,20261012,Wuhan,R64,7:40 PM,Dongfeng Voyah Center,Hard,Nikola Srecec,3,1,lilacaramels
+20261011-W-Beijing-F-Mirra_Andreeva-Qinwen_Zheng,Mirra Andreeva,Qinwen Zheng,R,R,20261011,Beijing,F,7:30 PM,Diamond Court,Hard,Marija Cicak,3,1,stard54
+20261010-W-Beijing-SF-Qinwen_Zheng-Elise_Mertens,Qinwen Zheng,Elise Mertens,R,R,20261010,Beijing,SF,7:00 PM,Capital Group Diamond,Hard,Miriam Bley,3,1,lilacaramels
+20261010-W-Beijing-SF-Mirra_Andreeva-Nikola_Bartunkova,Mirra Andreeva,Nikola Bartunkova,R,R,20261010,Beijing,SF,3:00 PM,,Hard,,3,1,stard54
+20261009-W-Beijing-QF-Elina_Svitolina-Qinwen_Zheng,Elina Svitolina,Qinwen Zheng,R,R,20261009,Beijing,QF,3:00 PM,Capital Group Diamond,Hard,Marija Cicak,3,1,lilacaramels
+20261008-W-Beijing-QF-Nikola_Bartunkova-Karolina_Muchova,Nikola Bartunkova,Karolina Muchova,R,R,20261008,Beijing,QF,3:10 PM,Diamond,Hard,Thomas Sweeney,3,1,Lowell
+20261007-W-Beijing-R16-Alina_Charaeva-Qinwen_Zheng,Alina Charaeva,Qinwen Zheng,R,R,20261007,Beijing,R16,7:00 PM,Capital Group Diamond,Hard,Tom Sweeney,3,1,lilacaramels
+20261006-W-Beijing-R16-Linda_Noskova-Ekaterina_Alexandrova,Linda Noskova,Ekaterina Alexandrova,R,R,20261006,Beijing,R16,12:30 PM,Diamond,Hard,Miriam Bley,3,1,Lowell
+20261005-W-Beijing-R32-Xinran_Sun-Coco_Gauff,Xinran Sun,Coco Gauff,R,R,20261005,Beijing,R32,10:10 PM,Capital Group Diamond,Hard,Miriam Bley,3,1,lilacaramels
+20261005-W-Beijing-R32-Marie_Bouzkova-Qinwen_Zheng,Marie Bouzkova,Qinwen Zheng,R,R,20261005,Beijing,R32,2:00 PM,Capital Group Diamond,Hard,Marija Cicak,3,1,lilacaramels
+20261004-W-Beijing-R32-Linda_Noskova-Viktorija_Golubic,Linda Noskova,Viktorija Golubic,R,R,20261004,Beijing,R32,2:40 PM,Lotus,Hard,Juan Zhang,3,1,Lowell
+20261003-W-Beijing-R64-Xinran_Sun-Cristina_Bucsa,Xinran Sun,Cristina Bucsa,R,R,20261003,Beijing,R64,6:20 PM,HSBC Moon,Hard,Christian Rask,3,1,lilacaramels
+20261003-W-Beijing-R64-Qinwen_Zheng-Anna_Kalinskaya,Qinwen Zheng,Anna Kalinskaya,R,R,20261003,Beijing,R64,4:00 PM,Capital Group Diamond,Hard,Ana Carvalho,3,1,lilacaramels
+20261001-W-Beijing-R128-Xinran_Sun-Eva_Lys,Xinran Sun,Eva Lys,R,R,20261001,Beijing,R128,7:10 PM,Capital Group Diamond,Hard,Marta Mrozkinska,3,1,lilacaramels
+20261001-W-Beijing-R128-Qinwen_Zheng-Han_Shi,Qinwen Zheng,Han Shi,R,R,20261001,Beijing,R128,11:00 AM,Capital Group Diamond,Hard,Tom Sweeney,3,1,lilacaramels
+20260925-W-Singapore-QF-Leylah_Fernandez-Mirra_Andreeva,Leylah Fernandez,Mirra Andreeva,L,R,20260925,Singapore,QF,6:30 PM,,Hard,,3,1,stard54
+20260924-W-BJK_Cup_Finals-QF-Jasmine_Paolini-Qinwen_Zheng,Jasmine Paolini,Qinwen Zheng,R,R,20260924,BJK Cup Finals,QF,8:15 PM,Centre,Hard,Thea Finke,3,1,lilacaramels
+20260923-W-Singapore-R16-Aliaksandra_Sasnovich-Mirra_Andreeva,Aliaksandra Sasnovich,Mirra Andreeva,R,R,20260923,Singapore,R16,6:30 PM,Centre Court,Hard,,3,1,stard54
+20260919-W-Guadalajara-F-Peyton_Stearns-Iva_Jovic,Peyton Stearns,Iva Jovic,R,R,20260919,Guadalajara,F,5:00 PM,Estadio Skarch,Hard,Fabio Souza,3,1,KleineBiere
+20260918-W-Guadalajara-SF-Iva_Jovic-Cristina_Bucsa,Iva Jovic,Cristina Bucsa,R,R,20260918,Guadalajara,SF,5:00 PM,Estadio Skarch,Hard,Raluca Andrei,3,1,KleineBiere
+20260917-W-Guadalajara-QF-Iva_Jovic-Magdalena_Frech,Iva Jovic,Magdalena Frech,R,R,20260917,Guadalajara,QF,2:30 PM,Estadio Skarch,Hard,Julie Kjendlie,3,1,KleineBiere
+20260916-W-Guadalajara-R16-Iva_Jovic-Zeynep_Sonmez,Iva Jovic,Zeynep Sonmez,R,R,20260916,Guadalajara,R16,3:00 PM,Estadio Skarch,Hard,Yamila Halle,3,1,KleineBiere
 20260909-W-US_Open-QF-Coco_Gauff-Mirra_Andreeva,Coco Gauff,Mirra Andreeva,R,R,20260909,US Open,QF,,Arthur Ashe Stadium,Hard,,3,A,stard54
+20260907-W-US_Open-R16-Iga_Swiatek-Qinwen_Zheng,Iga Swiatek,Qinwen Zheng,R,R,20260907,US Open,R16,11:40,Arthur Ashe,Hard,,3,A,lilacaramels
 20260907-W-US_Open-R16-Elena_Rybakina-Naomi_Osaka,Elena Rybakina,Naomi Osaka,R,R,20260907,US Open,R16,4:15 PM,Louis Armstrong Stadium,Hard,Louise Azemar Engzell,3,A,KleineBiere
 20260907-W-US_Open-R16-Coco_Gauff-Iva_Jovic,Coco Gauff,Iva Jovic,R,R,20260907,US Open,R16,7:00 PM,Arthur Ashe Stadium,Hard,Eva Asderaki-Moore,3,A,KleineBiere
 20260907-W-US_Open-R16-Anastasia_Potapova-Mirra_Andreeva,Anastasia Potapova,Mirra Andreeva,R,R,20260907,US Open,R16,11:00 AM,Armstrong,Hard,,3,A,stard54
+20260906-W-US_Open-R16-Marta_Kostyuk-Linda_Noskova,Marta Kostyuk,Linda Noskova,R,R,20260906,US Open,R16,12:50 PM,Louis Armstrong Stadium,Hard,Kelly Rask,3,1,Lowell
 20260905-W-US_Open-R32-Nikola_Bartunkova-Mirra_Andreeva,Nikola Bartunkova,Mirra Andreeva,R,R,20260905,US Open,R32,,Stadium 17,Hard,,3,A,stard54
+20260905-W-US_Open-R32-Madison_Keys-Qinwen_Zheng,Madison Keys,Qinwen Zheng,R,R,20260905,US Open,R32,11:10 AM,Grandstand,Hard,,3,A,lilacaramels
+20260905-W-US_Open-R32-Iga_Swiatek-Marie_Bouzkova,Iga Swiatek,Marie Bouzkova,R,R,20260905,US Open,R32,2:00 PM,Grandstand,Hard,,3,A,Carrie
 20260905-W-US_Open-R32-Elena_Rybakina-Yuliia_Starodubtseva,Elena Rybakina,Yuliia Starodubtseva,R,R,20260905,US Open,R32,9:00 PM,Grandstand,Hard,Marijana Veljovic,3,A,KleineBiere
 20260905-W-US_Open-R32-Coco_Gauff-Cristina_Bucsa,Coco Gauff,Cristina Bucsa,R,R,20260905,US Open,R32,3:45 PM,Arthur Ashe Stadium,Hard,Miriam Bley,3,A,KleineBiere
 20260905-W-US_Open-R32-Alexandra_Eala-Iva_Jovic,Alexandra Eala,Iva Jovic,L,R,20260905,US Open,R32,7:00 PM,Arthur Ashe Stadium,Hard,Kasia Radwan-Cho,3,A,KleineBiere
 20260904-W-US_Open-R64-Eva_Lys-Mirra_Andreeva,Eva Lys,Mirra Andreeva,R,R,20260904,US Open,R64,,Stadium 17,Hard,,3,A,stard54
+20260903-W-US_Open-R64-Qinwen_Zheng-Yulia_Putintseva,Qinwen Zheng,Yulia Putintseva,R,R,20260903,US Open,R64,3:15 PM,12,Hard,Damien Dumusois,3,A,lilacaramels
+20260903-W-US_Open-R64-Iga_Swiatek-Nadia_Podoroska,Iga Swiatek,Nadia Podoroska,R,R,20260903,US Open,R64,11:10 AM,Grandstand,Hard,,3,A,Carrie
 20260903-W-US_Open-R64-Francesca_Jones-Iva_Jovic,Francesca Jones,Iva Jovic,R,R,20260903,US Open,R64,7:00 PM,Stadium 17,Hard,Paula Vieira Souza,3,A,KleineBiere
+20260903-W-US_Open-R64-Elena_Rybakina-Jessica_Bouzas_Maneiro,Elena Rybakina,Jessica Bouzas Maneiro,R,R,20260903,US Open,R64,10:00 PM,Louis Armstrong Stadium,Hard,John Blom,3,A,KleineBiere
 20260902-W-US_Open-R64-Diana_Shnaider-Karolina_Pliskova,Diana Shnaider,Karolina Pliskova,L,R,20260902,US Open,R64,11:00 AM,6,Hard,,3,A,KleineBiere
 20260901-W-US_Open-R128-Madison_Keys-Alina_Korneeva,Madison Keys,Alina Korneeva,R,R,20260901,US Open,R128,11:30 AM,Arthur Ashe Stadium,Hard,Julie Kjendlie,3,A,KleineBiere
 20260901-W-US_Open-R128-Janice_Tjen-Mirra_Andreeva,Janice Tjen,Mirra Andreeva,R,R,20260901,US Open,R128,,Louis Armstrong Stadium,Hard,,3,A,stard54
 20260901-W-US_Open-R128-Iva_Jovic-Magdalena_Frech,Iva Jovic,Magdalena Frech,R,R,20260901,US Open,R128,9:00 PM,Grandstand,Hard,Aurelie Tourte,3,A,KleineBiere
+20260901-W-US_Open-R128-Elena_Rybakina-Thea_Frodin,Elena Rybakina,Thea Frodin,R,R,20260901,US Open,R128,,Grandstand,Hard,Nico Helwerth,3,A,lexie
+20260901-W-US_Open-R128-Darja_Semenistaja-Anastasia_Potapova,Darja Semenistaja,Anastasia Potapova,L,R,20260901,US Open,R128,5:30 PM,5,Hard,Nicholas Flentie,3,A,KleineBiere
 20260901-W-US_Open-R128-Coco_Gauff-Zeynep_Sonmez,Coco Gauff,Zeynep Sonmez,R,R,20260901,US Open,R128,7:00 PM,Arthur Ashe Stadium,Hard,Kader Nouni,3,A,KleineBiere
+20260831-W-US_Open-R128-Qinwen_Zheng-Kristina_Liutova,Qinwen Zheng,Kristina Liutova,R,R,20260831,US Open,R128,11:10 AM,Stadium 17,Hard,,3,A,lilacaramels
 20260831-W-US_Open-R128-Karolina_Muchova-Sinja_Kraus,Karolina Muchova,Sinja Kraus,R,R,20260831,US Open,R128,11:00 AM,Grandstand,Hard,Chase Urban,3,A,KleineBiere
+20260831-W-US_Open-R128-Iga_Swiatek-Xiyu_Wang,Iga Swiatek,Xiyu Wang,R,L,20260831,US Open,R128,7:20 PM,Louis Armstrong Stadium,Hard,,3,A,Carrie
 20260831-W-US_Open-R128-Caty_Mcnally-Anouk_Koevermans,Caty Mcnally,Anouk Koevermans,R,R,20260831,US Open,R128,,11,Hard,Fergus Murphy,3,A,Zindaras
 20260831-W-US_Open-R128-Anna_Kalinskaya-Anna_Blinkova,Anna Kalinskaya,Anna Blinkova,R,R,20260831,US Open,R128,1:30 PM,5,Hard,Jan Kaye,3,A,KleineBiere
 20260831-W-US_Open-R128-Amanda_Anisimova-Ashlyn_Krueger,Amanda Anisimova,Ashlyn Krueger,R,R,20260831,US Open,R128,2:30 PM,Louis Armstrong Stadium,Hard,Marija Cicak,3,A,KleineBiere
@@ -22,13 +99,18 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20260830-W-US_Open-R128-Emiliana_Arango-Xin_Yu_Wang,Emiliana Arango,Xin Yu Wang,R,R,20260830,US Open,R128,,6,Hard,Jan Kaye,3,A,KleineBiere
 20260830-W-US_Open-R128-Elina_Svitolina-Solana_Sierra,Elina Svitolina,Solana Sierra,R,R,20260830,US Open,R128,7:00 PM,Louis Armstrong Stadium,Hard,Julie Kjendlie,3,A,KleineBiere
 20260827-W-US_Open-Q3-Tamara_Zidansek-Bianca_Andreescu,Tamara Zidansek,Bianca Andreescu,R,R,20260827,US Open,Q3,,7,Hard,Aline Rocha,3,A,Zindaras
+20260827-W-US_Open-Q3-Elena_Pridankina-Qinwen_Zheng,Elena Pridankina,Qinwen Zheng,R,R,20260827,US Open,Q3,11:00 AM,Stadium 17,Hard,Jorge Ducci,3,A,lilacaramels
 20260827-W-US_Open-Q2-Arantxa_Rus-Suzan_Lamens,Arantxa Rus,Suzan Lamens,L,R,20260827,US Open,Q2,,15,Hard,Robin Lambours,3,A,Zindaras
+20260826-W-US_Open-Q2-Qinwen_Zheng-Clara_Burel,Qinwen Zheng,Clara Burel,R,R,20260826,US Open,Q2,11:00 AM,Stadium 17,Hard,Kelly Rask,3,A,lilacaramels
 20260826-W-US_Open-Q2-Bianca_Andreescu-Veronika_Podrez,Bianca Andreescu,Veronika Podrez,R,R,20260826,US Open,Q2,15:50,7,Hard,Julie Kjendlie,3,A,Zindaras
+20260824-W-US_Open-Q1-Xiaodi_You-Qinwen_Zheng,Xiaodi You,Qinwen Zheng,R,R,20260824,US Open,Q1,11:00 AM,Stadium 17,Hard,Marija Cicak,3,1,lilacaramels
 20260824-W-US_Open-Q1-Lisa_Pigato-Linda_Klimovicova,Lisa Pigato,Linda Klimovicova,R,R,20260824,US Open,Q1,1:15 PM,5,Hard,Joshua Brace,3,A,KleineBiere
 20260824-W-US_Open-Q1-Bianca_Andreescu-Eva_Vedder,Bianca Andreescu,Eva Vedder,R,R,20260824,US Open,Q1,,7,Hard,Jonas Welte,3,A,Zindaras
 20260824-W-Monterrey-R32-Ann_Li-Camila_Osorio,Ann Li,Camila Osorio,R,R,20260824,Monterrey,R32,,,Hard,,3,1,Isaac
 20260823-W-Cincinnati-F-Coco_Gauff-Jessica_Pegula,Coco Gauff,Jessica Pegula,R,R,20260823,Cincinnati,F,,,Hard,,3,1,Isaac
 20260819-W-Cincinnati-R16-Marta_Kostyuk-Mirra_Andreeva,Marta Kostyuk,Mirra Andreeva,R,R,20260819,Cincinnati,R16,,Champions Court,Hard,,3,1,stard54
+20260819-W-Cincinnati-R16-Iga_Swiatek-Diane_Parry,Iga Swiatek,Diane Parry,R,R,20260819,Cincinnati,R16,11:10 AM,Grandstand,Hard,Thomas Sweeney,3,1,Carrie
+20260819-W-Cincinnati-R16-Amanda_Anisimova-Linda_Noskova,Amanda Anisimova,Linda Noskova,R,R,20260819,Cincinnati,R16,3:00 PM,Champions Court,Hard,Nikola Srecec,3,1,Lowell
 20260818-W-Cincinnati-R32-Janice_Tjen-Mirra_Andreeva,Janice Tjen,Mirra Andreeva,R,R,20260818,Cincinnati,R32,,,Hard,,3,1,stard54
 20260818-W-Cincinnati-R32-Iva_Jovic-Marie_Bouzkova,Iva Jovic,Marie Bouzkova,R,R,20260818,Cincinnati,R32,9:00 PM,Grandstand,Hard,Kader Nouni,3,1,KleineBiere
 20260816-W-Cincinnati-R64-Mirra_Andreeva-Oleksandra_Oliynykova,Mirra Andreeva,Oleksandra Oliynykova,R,R,20260816,Cincinnati,R64,,Champions Court,Hard,,3,1,stard54
@@ -59,11 +141,16 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20260804-W-Toronto-R64-Mccartney_Kessler-Anna_Kalinskaya,Mccartney Kessler,Anna Kalinskaya,R,R,20260804,Toronto,R64,6:00 PM,Grandstand,Hard,Alessandro Germani,3,1,KleineBiere
 20260804-W-Toronto-R64-Madison_Keys-Antonia_Ruzic,Madison Keys,Antonia Ruzic,R,R,20260804,Toronto,R64,4:15 PM,Grandstand,Hard,Julie Kjendlie,3,1,KleineBiere
 20260804-W-Toronto-R64-Diana_Shnaider-Rebecca_Sramkova,Diana Shnaider,Rebecca Sramkova,L,R,20260804,Toronto,R64,2:15 PM,Grandstand,Hard,Jesse Greene,3,1,KleineBiere
+20260803-W-Toronto-R128-Nikola_Bartunkova-Bianca_Andreescu,Nikola Bartunkova,Bianca Andreescu,R,R,20260803,Toronto,R128,15:00,Centre Court,Hard,Julie Kjendlie,3,1,Zindaras
 20260801-W-Washington-SF-Naomi_Osaka-Alexandra_Eala,Naomi Osaka,Alexandra Eala,R,L,20260801,Washington,SF,,Stadium,Hard,Ettore Russo,3,1,KleineBiere
+20260801-W-Toronto-Q1-Lanlana_Tararudee-Qinwen_Zheng,Lanlana Tararudee,Qinwen Zheng,R,R,20260801,Toronto,Q1,1:15 PM,,Hard,,3,1,lilacaramels
 20260731-W-Washington-QF-Elina_Svitolina-Alexandra_Eala,Elina Svitolina,Alexandra Eala,R,L,20260731,Washington,QF,,Stadium,Hard,Paula Vieira Souza,3,1,KleineBiere
 20260729-W-Washington-R16-Alexandra_Eala-Leylah_Fernandez,Alexandra Eala,Leylah Fernandez,L,L,20260729,Washington,R16,11:00 AM,Stadium,Hard,,3,1,KleineBiere
+20260728-W-Washington-R32-Alexandra_Eala-Qinwen_Zheng,Alexandra Eala,Qinwen Zheng,L,R,20260728,Washington,R32,1:40 PM,Stadium,Hard,Paula Vieira Souza,3,1,lilacaramels
+20260717-W-Athens-QF-Qinwen_Zheng-Barbora_Krejcikova,Qinwen Zheng,Barbora Krejcikova,R,R,20260717,Athens,QF,5:30 PM,,Hard,Ettore Russo,3,1,lilacaramels
 20260717-W-Athens-QF-Alina_Korneeva-Tereza_Valentova,Alina Korneeva,Tereza Valentova,R,R,20260717,Athens,QF,,Grandstand,Hard,Marta Mrozinska,3,1,KleineBiere
 20260716-W-Athens-R16-Ann_Li-Alina_Korneeva,Ann Li,Alina Korneeva,R,R,20260716,Athens,R16,,Center Court,Hard,Julie Kjendlie,3,1,KleineBiere
+20260715-W-Athens-R16-Elena_Micic-Qinwen_Zheng,Elena Micic,Qinwen Zheng,R,R,20260715,Athens,R16,5:40 PM,,Hard,Julie Kjendlie,3,1,lilacaramels
 20260711-W-Wimbledon-F-Linda_Noskova-Karolina_Muchova,Linda Noskova,Karolina Muchova,R,R,20260711,Wimbledon,F,16:10,Centre Court,Grass,Robert Balmforth,3,A,Zindaras
 20260709-W-Wimbledon-SF-Linda_Noskova-Marta_Kostyuk,Linda Noskova,Marta Kostyuk,R,R,20260709,Wimbledon,SF,,Center Court,Grass,,3,A,Isaac
 20260709-W-Wimbledon-SF-Coco_Gauff-Karolina_Muchova,Coco Gauff,Karolina Muchova,R,R,20260709,Wimbledon,SF,,Centre Court,Grass,Allison Hughes,3,A,Zindaras
@@ -97,12 +184,14 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20260629-W-Wimbledon-R128-Bianca_Andreescu-Shuai_Zhang,Bianca Andreescu,Shuai Zhang,R,R,20260629,Wimbledon,R128,13:55,6,Grass,,3,A,Zindaras
 20260629-W-Wimbledon-R128-Belinda_Bencic-Mika_Stojsavljevic,Belinda Bencic,Mika Stojsavljevic,R,R,20260629,Wimbledon,R128,11:10 AM,18,Grass,Aurelia Tourte,3,A,Carrie
 20260629-W-Wimbledon-R128-Barbora_Krejcikova-Hannah_Klugman,Barbora Krejcikova,Hannah Klugman,R,R,20260629,Wimbledon,R128,5:30 PM,3,Grass,,3,A,Carrie
+20260628-W-ITF_Palma_del_Rio-F-Elena_Micic-Eva_Vedder,Elena Micic,Eva Vedder,R,R,20260628,ITF Palma del Rio,F,,,Hard,,3,1,Zindaras
 20260626-W-Bad_Homburg-SF-Naomi_Osaka-Xin_Yu_Wang,Naomi Osaka,Xin Yu Wang,R,R,20260626,Bad Homburg,SF,,,Grass,,3,1,dagmar
 20260624-W-Wimbledon-Q2-Jil_Teichmann-Bianca_Andreescu,Jil Teichmann,Bianca Andreescu,L,R,20260624,Wimbledon,Q2,,,Grass,,3,A,Zindaras
 20260624-W-Bad_Homburg-R16-Ekaterina_Alexandrova-Mirra_Andreeva,Ekaterina Alexandrova,Mirra Andreeva,R,R,20260624,Bad Homburg,R16,11:00 AM,,Grass,,3,1,stard54
 20260623-W-Bad_Homburg-R16-Naomi_Osaka-Elise_Mertens,Naomi Osaka,Elise Mertens,R,,20260623,Bad Homburg,R16,,Centre,Grass,,3,1,Dagmar Velez
 20260622-W-Bad_Homburg-R32-Diana_Shnaider-Clara_Tauson,Diana Shnaider,Clara Tauson,L,R,20260622,Bad Homburg,R32,,Centre Court,Grass,Martina Baldi,3,1,KleineBiere
 20260620-W-Berlin-SF-Alexandra_Eala-Linda_Noskova,Alexandra Eala,Linda Noskova,L,R,20260620,Berlin,SF,,Steffi Graf Stadion,Grass,Katarzyna Radwan-Cho,3,1,KleineBiere
+20260619-W-Berlin-QF-Paula_Badosa-Linda_Noskova,Paula Badosa,Linda Noskova,R,R,20260619,Berlin,QF,,,Grass,,3,1,Isaac
 20260619-W-Berlin-QF-Alexandra_Eala-Elina_Svitolina,Alexandra Eala,Elina Svitolina,L,R,20260619,Berlin,QF,,Steffi Graf Stadion,Grass,Marija Cicak,3,1,KleineBiere
 20260613-W-s_Hertogenbosch-SF-Barbora_Krejcikova-Magda_Linette,Barbora Krejcikova,Magda Linette,R,R,20260613,s Hertogenbosch,SF,,,Grass,,3,1,Isaac
 20260613-W-Queens_Club-SF-Emma_Raducanu-Iva_Jovic,Emma Raducanu,Iva Jovic,R,R,20260613,Queens Club,SF,,Andy Murray Arena,Grass,Alison Hughes,3,1,KleineBiere
@@ -134,10 +223,12 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20260525-W-Roland_Garros-R128-Iga_Swiatek-Emerson_Jones,Iga Swiatek,Emerson Jones,R,R,20260525,Roland Garros,R128,12:10,Court Philippe-Chatrier,Clay,Alison Hughes,3,A,Zindaras
 20260524-W-Roland_Garros-R128-Mirra_Andreeva-Fiona_Ferro,Mirra Andreeva,Fiona Ferro,R,R,20260524,Roland Garros,R128,,Court Phillipe Chatrier,Clay,,3,A,stard54
 20260524-W-Roland_Garros-R128-Barbora_Krejcikova-Hailey_Baptiste,Barbora Krejcikova,Hailey Baptiste,R,R,20260524,Roland Garros,R128,,,Clay,,3,A,alexstrout
+20260522-W-Strasbourg-SF-Emma_Navarro-Ann_Li,Emma Navarro,Ann Li,R,R,20260522,Strasbourg,SF,2:40 PM,Patrice Dominguez,Clay,Morgane Lara,3,1,Lowell
 20260521-W-Roland_Garros-Q3-Maja_Chwalinska-Suzan_Lamens,Maja Chwalinska,Suzan Lamens,R,L,20260521,Roland Garros,Q3,17:10,6,Clay,Louise Azemar Engzell,3,A,Zindaras
 20260520-W-Strasbourg-R16-Emma_Navarro-Iva_Jovic,Emma Navarro,Iva Jovic,R,R,20260520,Strasbourg,R16,,Court Patrice Dominguez,Clay,Kader Nouni,3,1,KleineBiere
 20260520-W-Roland_Garros-Q2-Viktoria_Hruncakova-Bianca_Andreescu,Viktoria Hruncakova,Bianca Andreescu,R,R,20260520,Roland Garros,Q2,13:10,14,Clay,Francois Lutz,3,A,Zindaras
 20260519-W-Roland_Garros-Q1-Daphnee_Mpetshi_Perricard-Bianca_Andreescu,Daphnee Mpetshi Perricard,Bianca Andreescu,R,R,20260519,Roland Garros,Q1,10:10,Court Suzanne-Lenglen,Clay,Ana Carvalho,3,A,Zindaras
+20260513-W-Rome-QF-Elena_Rybakina-Elina_Svitolina,Elena Rybakina,Elina Svitolina,R,R,20260513,Rome,QF,8:00 PM,Center,Clay,Thomas Sweeney,3,1,Lowell
 20260512-W-Rome-QF-Coco_Gauff-Mirra_Andreeva,Coco Gauff,Mirra Andreeva,R,R,20260512,Rome,QF,,Campo Centrale,Clay,,3,1,stard54
 20260511-W-Rome-R16-Mirra_Andreeva-Elise_Mertens,Mirra Andreeva,Elise Mertens,R,R,20260511,Rome,R16,,,Clay,,3,1,stard54
 20260510-W-Rome-R32-Naomi_Osaka-Diana_Shnaider,Naomi Osaka,Diana Shnaider,R,L,20260510,Rome,R32,2:30 PM,BNP Paribas Arena,Clay,Marija Cicak,3,1,KleineBiere
@@ -164,6 +255,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20260422-W-Madrid-R128-Anastasia_Pavlyuchenkova-Alexandra_Eala,Anastasia Pavlyuchenkova,Alexandra Eala,R,L,20260422,Madrid,R128,,,Clay,,3,1,Isaac
 20260421-W-Madrid-R128-Magda_Linette-Robin_Montgomery,Magda Linette,Robin Montgomery,R,L,20260421,Madrid,R128,,,Clay,,3,1,Isaac
 20260418-W-Stuttgart-SF-Elena_Rybakina-Mirra_Andreeva,Elena Rybakina,Mirra Andreeva,R,R,20260418,Stuttgart,SF,,Centre,Clay,,3,1,stard54
+20260417-W-Stuttgart-QF-Linda_Noskova-Elina_Svitolina,Linda Noskova,Elina Svitolina,R,R,20260417,Stuttgart,QF,12:35 PM,Centre,Clay,Nico Helwerth,3,1,Lowell
 20260417-W-Stuttgart-QF-Iga_Swiatek-Mirra_Andreeva,Iga Swiatek,Mirra Andreeva,R,R,20260417,Stuttgart,QF,,Centre,Clay,,3,1,stard54
 20260416-W-Stuttgart-R16-Elena_Rybakina-Diana_Shnaider,Elena Rybakina,Diana Shnaider,R,L,20260416,Stuttgart,R16,,Centre Court,Clay,Miriam Bley,3,1,KleineBiere
 20260416-W-Stuttgart-R16-Alycia_Parks-Mirra_Andreeva,Alycia Parks,Mirra Andreeva,R,R,20260416,Stuttgart,R16,,Centre,Clay,,3,1,stard54
@@ -183,6 +275,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20260407-W-BJK_Cup_Group_I-RR-Amarissa_Kiara_Toth-Anouk_Koevermans,Amarissa Kiara Toth,Anouk Koevermans,R,R,20260407,BJK Cup Group I,RR,12:40,,Clay,Alison Hughes,3,1,Zindaras
 20260404-W-Charleston-SF-Iva_Jovic-Jessica_Pegula,Iva Jovic,Jessica Pegula,R,R,20260404,Charleston,SF,1:00 PM,Credit One Stadium,Clay,Marija Cicak,3,1,KleineBiere
 20260403-W-Charleston-QF-Iva_Jovic-Anna_Kalinskaya,Iva Jovic,Anna Kalinskaya,R,R,20260403,Charleston,QF,,Credit One Stadium,Clay,Julie Kjendlie,3,1,KleineBiere
+20260402-W-ITF_Nantes-QF-Elizara_Yaneva-Jeline_Vandromme,Elizara Yaneva,Jeline Vandromme,R,R,20260402,ITF Nantes,QF,,,Hard,,3,1,Isaac
 20260402-W-Charleston-R16-Iva_Jovic-Sofia_Kenin,Iva Jovic,Sofia Kenin,R,R,20260402,Charleston,R16,,Credit One Stadium,Clay,Miriam Bley,3,1,KleineBiere
 20260401-W-Charleston-R32-Iva_Jovic-Alycia_Parks,Iva Jovic,Alycia Parks,R,R,20260401,Charleston,R32,11:00 AM,Credit One Stadium,Clay,,3,1,KleineBiere
 20260401-W-Charleston-R32-Bianca_Andreescu-Sofia_Kenin,Bianca Andreescu,Sofia Kenin,R,R,20260401,Charleston,R32,,Credit One Stadium,Clay,Ettore Russo,3,1,Zindaras
@@ -300,6 +393,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20260121-W-Australian_Open-R64-Diana_Shnaider-Talia_Gibson,Diana Shnaider,Talia Gibson,L,R,20260121,Australian Open,R64,11:00 AM,Kia Arena,Hard,Kelly Rask,3,A,KleineBiere
 20260121-W-Australian_Open-R64-Coco_Gauff-Olga_Danilovic,Coco Gauff,Olga Danilovic,R,L,20260121,Australian Open,R64,3:00 PM,MCA,Hard,Fergus Murphy,3,A,KleineBiere
 20260121-W-Australian_Open-R64-Anastasia_Potapova-Emma_Raducanu,Anastasia Potapova,Emma Raducanu,R,R,20260121,Australian Open,R64,15:25,ANZ Arena,Hard,,3,A,Sid
+20260121-W-Australian_Open-R64-Amanda_Anisimova-Katerina_Siniakova,Amanda Anisimova,Katerina Siniakova,R,R,20260121,Australian Open,R64,,Margaret Court Arena,Hard,,3,A,Isaac
 20260121-W-Australian_Open-R64-Alycia_Parks-Karolina_Muchova,Alycia Parks,Karolina Muchova,R,R,20260121,Australian Open,R64,6:45 PM,1573 Arena,Hard,Scott Noble,3,A,KleineBiere
 20260120-W-Australian_Open-R64-Elina_Svitolina-Linda_Klimovicova,Elina Svitolina,Linda Klimovicova,R,R,20260120,Australian Open,R64,,John Cain Arena,Hard,,3,A,Isaac
 20260120-W-Australian_Open-R128-Maya_Joint-Tereza_Valentova,Maya Joint,Tereza Valentova,R,R,20260120,Australian Open,R128,11:00 AM,John Cain Arena,Hard,Meruyert Kaukeyeva,3,A,KleineBiere
@@ -344,6 +438,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20260108-W-Brisbane-R16-Amanda_Anisimova-Marta_Kostyuk,Amanda Anisimova,Marta Kostyuk,R,R,20260108,Brisbane,R16,,Pat Rafter Arena,Hard,,3,1,Isaac
 20260107-W-United_Cup-RR-Iga_Swiatek-Suzan_Lamens,Iga Swiatek,Suzan Lamens,R,R,20260107,United Cup,RR,12:20 PM,Ken Rosewall Arena,Hard,Eva Asderaki-Moore,3,1,Carrie
 20260107-W-United_Cup-QF-Solana_Sierra-Belinda_Bencic,Solana Sierra,Belinda Bencic,R,R,20260107,United Cup,QF,,,Hard,Arnaud Gabas,3,1,Isaac
+20260107-W-United_Cup-QF-Coco_Gauff-Maria_Sakkari,Coco Gauff,Maria Sakkari,R,R,20260107,United Cup,QF,,,Hard,,3,1,Rorschach
 20260107-W-Brisbane-R32-Mirra_Andreeva-Olivia_Gadecki,Mirra Andreeva,Olivia Gadecki,R,R,20260107,Brisbane,R32,5:55 PM,Show Court 1,Hard,Martina Baldi,3,1,stard54
 20260107-W-Brisbane-R16-Sorana_Cirstea-Aryna_Sabalenka,Sorana Cirstea,Aryna Sabalenka,R,R,20260107,Brisbane,R16,,,Hard,,3,1,Isaac
 20260107-W-Auckland-R16-Iva_Jovic-Sara_Bejlek,Iva Jovic,Sara Bejlek,R,L,20260107,Auckland,R16,,Centre Court,Hard,Meruyert Kaukeyeva,3,1,KleineBiere
@@ -358,6 +453,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20251214-W-Dutch_Championships-F-Sarah_Van_Emst-Britt_Du_Pree,Sarah Van Emst,Britt Du Pree,R,R,20251214,Dutch Championships,F,12:20,NTC Amstelveen,Hard,,3,1,Zindaras
 20251213-W-ITF_Sharm_El_Sheikh-SF-Yaroslava_Bartashevich-Hibah_Shaikh,Yaroslava Bartashevich,Hibah Shaikh,R,R,20251213,ITF Sharm El Sheikh,SF,,,Hard,,3,1,Isaac
 20251212-W-ITF_Sharm_El_Sheikh-QF-Tara_Wurth-Katy_Dunne,Tara Wurth,Katy Dunne,R,R,20251212,ITF Sharm El Sheikh,QF,,,Hard,,3,1,Isaac
+20251211-W-Limoges-R16-Elsa_Jacquemot-Gabriela_Andrea_Knutson,Elsa Jacquemot,Gabriela Andrea Knutson,R,R,20251211,Limoges,R16,,,Hard,,3,1,Isaac
 20251210-W-ITF_Sharm_El_Sheikh-R32-Nada_Fouad-Daria_Khomutsianskaya,Nada Fouad,Daria Khomutsianskaya,R,R,20251210,ITF Sharm El Sheikh,R32,,4,Hard,,3,1,Isaac
 20251210-W-ITF_Sharm_El_Sheikh-R32-Kamilla_Bartone-Cagla_Buyukakcay,Kamilla Bartone,Cagla Buyukakcay,R,R,20251210,ITF Sharm El Sheikh,R32,,,Hard,,3,1,Isaac
 20251209-W-ITF_Sharm_El_Sheikh-Q2-Paula_Cembranos-Nemha_Sarah_Kispotta,Paula Cembranos,Nemha Sarah Kispotta,R,R,20251209,ITF Sharm El Sheikh,Q2,,,Hard,,3,1,Isaac
@@ -368,8 +464,10 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20251201-W-Angers-R32-Tiantsoa_Sarah_Rakotomanga_Rajaonah-Linda_Klimovicova,Tiantsoa Sarah Rakotomanga Rajaonah,Linda Klimovicova,L,R,20251201,Angers,R32,,,Hard,,3,1,Isaac
 20251125-W-ITF_Trnava-Q2-Weronika_Ewald-Petra_Sedlackova,Weronika Ewald,Petra Sedlackova,R,R,20251125,ITF Trnava,Q2,,,Hard,,3,1,Isaac
 20251124-W-ITF_Trnava-Q1-Stella_Kovacicova-Sofya_Lansere,Stella Kovacicova,Sofya Lansere,R,R,20251124,ITF Trnava,Q1,,,Hard,,3,1,Isaac
+20251123-W-ITF_Trnava-F-Lucie_Havlickova-Elizara_Yaneva,Lucie Havlickova,Elizara Yaneva,R,R,20251123,ITF Trnava,F,,,Hard,,3,1,Isaac
 20251120-W-ITF_Trnava-R16-Lucie_Havlickova-Alicia_Dudeney,Lucie Havlickova,Alicia Dudeney,R,R,20251120,ITF Trnava,R16,,,Hard,,3,1,Isaac
 20251120-W-ITF_Petange-R16-Jeline_Vandromme-Samira_De_Stefano,Jeline Vandromme,Samira De Stefano,R,L,20251120,ITF Petange,R16,,,Hard,,3,1,Isaac
+20251119-W-ITF_Trnava-R32-Ranah_Akua_Stoiber-Mia_Chudejova,Ranah Akua Stoiber,Mia Chudejova,R,R,20251119,ITF Trnava,R32,,,Hard,,3,1,Isaac
 20251119-W-ITF_Petange-R32-Noma_Noha_Akugue-Oceane_Dodin,Noma Noha Akugue,Oceane Dodin,L,R,20251119,ITF Petange,R32,,,Hard,,3,1,Isaac
 20251116-W-BJK_Cup_Playoffs-RR-Shrivalli_Rashmikaa_Bhamidipaty-Anouk_Koevermans,Shrivalli Rashmikaa Bhamidipaty,Anouk Koevermans,R,R,20251116,BJK Cup Playoffs,RR,,Bengaluru,Hard,Morgane Lara,3,1,Zindaras
 20251116-W-BJK_Cup_Playoffs-RR-Linda_Klimovicova-Elena_Ruxandra_Bertea,Linda Klimovicova,Elena Ruxandra Bertea,R,R,20251116,BJK Cup Playoffs,RR,,,Hard,,3,1,Isaac
@@ -422,6 +520,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20251010-W-Wuhan-QF-Katerina_Siniakova-Jessica_Pegula,Katerina Siniakova,Jessica Pegula,R,R,20251010,Wuhan,QF,11:10 AM,Center,Hard,Miriam Bley,3,1,Lowell
 20251010-W-Mallorca-QF-Noma_Noha_Akugue-Lola_Radivojevic,Noma Noha Akugue,Lola Radivojevic,L,R,20251010,Mallorca,QF,,,Clay,,3,1,Isaac
 20251009-W-Wuhan-R16-Jasmine_Paolini-Clara_Tauson,Jasmine Paolini,Clara Tauson,R,R,20251009,Wuhan,R16,3:00 PM,Center,Hard,,3,1,Mike Allen
+20251009-W-Wuhan-R16-Elena_Rybakina-Linda_Noskova,Elena Rybakina,Linda Noskova,R,R,20251009,Wuhan,R16,,,Hard,,3,1,Isaac
 20251008-W-Wuhan-R32-Iva_Jovic-Jessica_Bouzas_Maneiro,Iva Jovic,Jessica Bouzas Maneiro,R,R,20251008,Wuhan,R32,11:10 AM,3,Hard,Ekaterina Inozemtseva,3,1,Lowell
 20251007-W-Wuhan-R64-Marta_Kostyuk-Karolina_Muchova,Marta Kostyuk,Karolina Muchova,R,R,20251007,Wuhan,R64,1:10 PM,1,Hard,Alessandro Germani,3,1,Lowell
 20251007-W-Wuhan-R64-Belinda_Bencic-Donna_Vekic,Belinda Bencic,Donna Vekic,R,R,20251007,Wuhan,R64,3:50PM,1,Hard,Zhang J.,3,1,Mike Allen
@@ -482,6 +581,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20250830-W-US_Open-R32-Karolina_Muchova-Linda_Noskova,Karolina Muchova,Linda Noskova,R,R,20250830,US Open,R32,11:10 AM,Grandstand,Hard,Timo Janzen,3,A,Lowell
 20250830-W-US_Open-R32-Jaqueline_Cristian-Amanda_Anisimova,Jaqueline Cristian,Amanda Anisimova,R,R,20250830,US Open,R32,5:30 PM,Grandstand,Hard,Miriam Bley,3,A,Lowell
 20250830-W-US_Open-R32-Diane_Parry-Marta_Kostyuk,Diane Parry,Marta Kostyuk,R,R,20250830,US Open,R32,,5,Hard,,3,A,Matt
+20250830-W-US_Open-R32-Coco_Gauff-Magdalena_Frech,Coco Gauff,Magdalena Frech,R,R,20250830,US Open,R32,,,Hard,,3,A,Rorschach
 20250829-W-US_Open-R32-Mirra_Andreeva-Taylor_Townsend,Mirra Andreeva,Taylor Townsend,R,L,20250829,US Open,R32,,Arthur Ashe Stadium,Hard,,3,A,stard54
 20250829-W-US_Open-R32-Elena_Rybakina-Emma_Raducanu,Elena Rybakina,Emma Raducanu,R,R,20250829,US Open,R32,11:10 AM,Louis Armstrong Stadium,Hard,Aline Rocha,3,A,Lowell
 20250828-W-US_Open-R64-Naomi_Osaka-Hailey_Baptiste,Naomi Osaka,Hailey Baptiste,R,R,20250828,US Open,R64,,,Hard,,3,A,alexstrout
@@ -901,6 +1001,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20250113-W-Australian_Open-R128-Iga_Swiatek-Katerina_Siniakova,Iga Swiatek,Katerina Siniakova,R,R,20250113,Australian Open,R128,2:20 PM,John Cain Arena,Hard,Julie Minori Kjendlie,3,A,Carrie
 20250113-W-Australian_Open-R128-Coco_Gauff-Sofia_Kenin,Coco Gauff,Sofia Kenin,R,R,20250113,Australian Open,R128,11:45,RLA,Hard,Timo Janzen,3,A,KleineBiere
 20250112-W-Australian_Open-R128-Suzan_Lamens-Veronika_Erjavec,Suzan Lamens,Veronika Erjavec,R,R,20250112,Australian Open,R128,,15,Hard,,3,A,Zindaras
+20250112-W-Australian_Open-R128-Aryna_Sabalenka-Sloane_Stephens,Aryna Sabalenka,Sloane Stephens,R,R,20250112,Australian Open,R128,,Laver,Hard,,3,A,lexie
 20250111-W-Australian_Open-R128-Marie_Bouzkova-Mirra_Andreeva,Marie Bouzkova,Mirra Andreeva,R,R,20250111,Australian Open,R128,,,Hard,,3,A,Isaac
 20250110-W-Hobart-SF-Maya_Joint-Elise_Mertens,Maya Joint,Elise Mertens,R,R,20250110,Hobart,SF,,Centre,Hard,,3,1,Sarah Strange
 20250107-W-Hobart-R32-Olga_Danilovic-Maya_Joint,Olga Danilovic,Maya Joint,L,R,20250107,Hobart,R32,,,Hard,,3,1,Isaac
@@ -1341,6 +1442,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20240119-W-Australian_Open-R32-Oceane_Dodin-Clara_Burel,Oceane Dodin,Clara Burel,R,R,20240119,Australian Open,R32,,,Hard,,3,1,Isaac
 20240119-W-Australian_Open-R32-Jasmine_Paolini-Anna_Blinkova,Jasmine Paolini,Anna Blinkova,R,R,20240119,Australian Open,R32,,,Hard,,3,A,Isaac
 20240119-W-Australian_Open-R32-Diane_Parry-Mirra_Andreeva,Diane Parry,Mirra Andreeva,R,R,20240119,Australian Open,R32,14:10,3,Hard,Thea Finke,3,A,Zindaras
+20240119-W-Australian_Open-R32-Alycia_Parks-Coco_Gauff,Alycia Parks,Coco Gauff,R,R,20240119,Australian Open,R32,,Margaret Court Arena,Hard,Jaume Campistol Mas,3,A,lilacaramels
 20240118-W-Australian_Open-R64-Katie_Boulter-Qinwen_Zheng,Katie Boulter,Qinwen Zheng,R,R,20240118,Australian Open,R64,,,Hard,,3,1,Isaac
 20240118-W-Australian_Open-R64-Elena_Rybakina-Anna_Blinkova,Elena Rybakina,Anna Blinkova,R,R,20240118,Australian Open,R64,20:05,Rod Laver Arena,Hard,Greg Allensworth,3,A,Zindaras
 20240118-W-Australian_Open-R64-Danielle_Collins-Iga_Swiatek,Danielle Collins,Iga Swiatek,R,R,20240118,Australian Open,R64,12:15 PM,Rod Laver Arena,Hard,,3,A,Carrie
@@ -1391,6 +1493,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20231031-W-ITF_Bratislava-Q2-Radka_Zelnickova-Aneta_Laboutkova,Radka Zelnickova,Aneta Laboutkova,R,L,20231031,ITF Bratislava,Q2,,,Hard,,3,1,Isaac
 20231031-W-Cancun_Finals-RR-Maria_Sakkari-Elena_Rybakina,Maria Sakkari,Elena Rybakina,R,R,20231031,Cancun Finals ,RR,,,Hard,Pierre Bacchi,3,1,Isaac
 20231030-W-Cancun_Finals-RR-Iga_Swiatek-Marketa_Vondrousova,Iga Swiatek,Marketa Vondrousova,R,L,20231030,Cancun Finals,RR,5:15 PM,Estadio Paradisus,Hard,Pierre Bacchi,3,1,Carrie
+20231025-W-Zhuhai-RR-Donna_Vekic-Qinwen_Zheng,Donna Vekic,Qinwen Zheng,R,R,20231025,Zhuhai,RR,,,Hard,Cecilia Alberti,3,1,lilacaramels
 20231015-W-ITF_Hua_Hin-Q1-Daria_Nazarenko-Tyra_Lithiby,Daria Nazarenko,Tyra Lithiby,R,R,20231015,ITF Hua Hin,Q1,,,Hard,,3,1,Isaac
 20231002-W-Beijing-R64-Elena_Rybakina-Qinwen_Zheng,Elena Rybakina,Qinwen Zheng,R,R,20231002,Beijing,R64,,,Hard,,3,1,Isaac
 20230922-W-Guadalajara-SF-Maria_Sakkari-Caroline_Garcia,Maria Sakkari,Caroline Garcia,R,R,20230922,Guadalajara,SF,6:10 PM,Akron Tennis Stadium,Hard,Cecilia Alberti,3,1,Lowell
@@ -1413,9 +1516,11 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20230903-W-US_Open-R16-Xin_Yu_Wang-Karolina_Muchova,Xin Yu Wang,Karolina Muchova,R,R,20230903,US Open,R16,11:10 AM,Armstrong,Hard,Julie Kjendlie,3,1,emile
 20230903-W-US_Open-R16-Sorana_Cirstea-Belinda_Bencic,Sorana Cirstea,Belinda Bencic,R,R,20230903,US Open,R16,,,Hard,,3,1,Isaac
 20230903-W-US_Open-R16-Coco_Gauff-Caroline_Wozniacki,Coco Gauff,Caroline Wozniacki,R,R,20230903,US Open,R16,,Arthur Ashe Stadium,Hard,,3,1,Isaac
+20230902-W-US_Open-R32-Coco_Gauff-Elise_Mertens,Coco Gauff,Elise Mertens,R,R,20230902,US Open,R32,,,Hard,,3,1,Rorschach
 20230901-W-US_Open-R32-Taylor_Townsend-Karolina_Muchova,Taylor Townsend,Karolina Muchova,L,R,20230901,US Open,R32,11:10,Armstrong,Hard,Arnaud Gabas,3,A,Zindaras
 20230901-W-US_Open-R32-Sorana_Cirstea-Elena_Rybakina,Sorana Cirstea,Elena Rybakina,R,R,20230901,US Open,R32,,,Hard,,3,1,Isaac
 20230901-W-US_Open-R32-Jennifer_Brady-Caroline_Wozniacki,Jennifer Brady,Caroline Wozniacki,R,R,20230901,US Open,R32,3:00 PM,Arthur Ashe,Hard,,3,A,KleineBiere
+20230831-W-US_Open-R64-Madison_Keys-Yanina_Wickmayer,Madison Keys,Yanina Wickmayer,R,R,20230831,US Open,R64,,,Hard,,3,A,Rorschach
 20230831-W-US_Open-R64-Caroline_Wozniacki-Petra_Kvitova,Caroline Wozniacki,Petra Kvitova,R,L,20230831,US Open,R64,21:15,Arthur Ashe Stadium,Hard,Louise Azemar Engzell,3,A,Zindaras
 20230830-W-US_Open-R64-Jennifer_Brady-Magda_Linette,Jennifer Brady,Magda Linette,R,R,20230830,US Open,R64,,,Hard,,3,1,Isaac
 20230830-W-US_Open-R64-Coco_Gauff-Mirra_Andreeva,Coco Gauff,Mirra Andreeva,R,R,20230830,US Open,R64,,,Hard,,3,A,Isaac
@@ -2159,6 +2264,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20210904-W-US_Open-R32-Bianca_Andreescu-Greet_Minnen,Bianca Andreescu,Greet Minnen,R,R,20210904,US Open,R32,11:10,Armstrong,Hard,James Keothavong,3,1,Zindaras
 20210904-W-US_Open-R32-Ashleigh_Barty-Shelby_Rogers,Ashleigh Barty,Shelby Rogers,R,R,20210904,US Open,R32,7:15 PM,Arthur Ashe Stadium,Hard,,3,1,Lowell
 20210903-W-US_Open-R32-Victoria_Azarenka-Garbine_Muguruza,Victoria Azarenka,Garbine Muguruza,R,R,20210903,US Open,R32,,,Hard,,3,1,Isaac
+20210903-W-US_Open-R32-Sloane_Stephens-Angelique_Kerber,Sloane Stephens,Angelique Kerber,R,L,20210903,US Open,R32,,Ashe,Hard,,3,1,Rorschach
 20210903-W-US_Open-R32-Leylah_Fernandez-Naomi_Osaka,Leylah Fernandez,Naomi Osaka,R,R,20210903,US Open,R32,,Arthur Ashe Stadium,Hard,Alison Hughes,3,1,Lowell
 20210903-W-US_Open-R32-Daria_Kasatkina-Elina_Svitolina,Daria Kasatkina,Elina Svitolina,R,R,20210903,US Open,R32,1:15 PM,Grandstand,Hard,,3,1,Lowell
 20210902-W-US_Open-R64-Shuai_Zhang-Emma_Raducanu,Shuai Zhang,Emma Raducanu,R,R,20210902,US Open,R64,12.00 PM,10,Hard,,3,1,Colin
@@ -2246,6 +2352,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20210629-W-Wimbledon-R128-Ashleigh_Barty-Carla_Suarez_Navarro,Ashleigh Barty,Carla Suarez Navarro,R,R,20210629,Wimbledon,R128,13:35,Centre,Grass,Emmanuel Joseph,3,T,Zindaras
 20210628-W-Wimbledon-R128-Su_Wei_Hsieh-Iga_Swiatek,Su Wei Hsieh,Iga Swiatek,R,R,20210628,Wimbledon,R128,17:40,1,Grass,Fiona Edwards,3,T,Zindaras
 20210627-W-ITF_Alkmaar-F-Quirine_Lemoine-Julia_Avdeeva,Quirine Lemoine,Julia Avdeeva,L,R,20210627,ITF Alkmaar,F,,,Clay,,3,1,Zindaras
+20210625-W-Bad_Homburg-SF-Petra_Kvitova-Angelique_Kerber,Petra Kvitova,Angelique Kerber,L,L,20210625,Bad Homburg,SF,,,Grass,,3,1,Rorschach
 20210623-W-Eastbourne-R16-Bianca_Andreescu-Anett_Kontaveit,Bianca Andreescu,Anett Kontaveit,R,R,20210623,Eastbourne,R16,,Centre,Grass,Cecilia Alberti,3,1,Zindaras
 20210622-W-Eastbourne-R32-Shelby_Rogers-Kiki_Bertens,Shelby Rogers,Kiki Bertens,R,R,20210622,Eastbourne,R32,,5,Grass,Ettore Russo,3,1,Zindaras
 20210622-W-Eastbourne-R32-Bianca_Andreescu-Christina_Mchale,Bianca Andreescu,Christina Mchale,R,R,20210622,Eastbourne,R32,13:45,4,Grass,Adelka Cinko,3,1,Zindaras
@@ -2260,6 +2367,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20210607-W-Nottingham-R64-Francesca_Jones-Georgina_Garcia_Perez,Francesca Jones,Georgina Garcia Perez,R,R,20210607,Nottingham,R64,11:10,1,Grass,Kelly Thomson,3,1,Zindaras
 20210607-W-Nottingham-R64-Emma_Raducanu-Harriet_Dart,Emma Raducanu,Harriet Dart,R,R,20210607,Nottingham,R64,,Centre,Grass,Kelly Thomson,3,1,Zindaras
 20210606-W-Roland_Garros-R16-Marketa_Vondrousova-Paula_Badosa,Marketa Vondrousova,Paula Badosa,L,R,20210606,Roland Garros,R16,13:00,Suzanne Lenglen,Clay,Marijana Veljovic,3,0,Zindaras
+20210605-W-Bad_Homburg-QF-Amanda_Anisimova-Angelique_Kerber,Amanda Anisimova,Angelique Kerber,R,L,20210605,Bad Homburg,QF,,,Grass,,3,1,Rorschach
 20210604-W-Roland_Garros-R32-Tamara_Zidansek-Katerina_Siniakova,Tamara Zidansek,Katerina Siniakova,R,R,20210604,Roland Garros,R32,,7,Clay,Robert Balmforth,3,0,Zindaras
 20210602-W-Roland_Garros-R64-Veronika_Kudermetova-Katerina_Siniakova,Veronika Kudermetova,Katerina Siniakova,R,R,20210602,Roland Garros,R64,11:10,14,Clay,Timothee Mevel,3,0,Zindaras
 20210602-W-Roland_Garros-R64-Serena_Williams-Mihaela_Buzarnescu,Serena Williams,Mihaela Buzarnescu,R,L,20210602,Roland Garros,R64,18:10,Philippe Chatrier,Clay,Renaud Lichtenstein,3,0,Zindaras
@@ -2809,6 +2917,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20190409-W-Bogota-R32-Emiliana_Arango-Bibiane_Schoofs,Emiliana Arango,Bibiane Schoofs,R,R,20190409,Bogota,R32,7:50,Centre,Clay,Fabio Souza,3,1,Zindaras
 20190408-W-Lugano-R32-Arantxa_Rus-Viktorija_Golubic,Arantxa Rus,Viktorija Golubic,L,R,20190408,Lugano,R32,17:20,Centre,Clay,Alessandro Germani,3,1,Zindaras
 20190406-W-Charleston-SF-Caroline_Wozniacki-Petra_Martic,Caroline Wozniacki,Petra Martic,R,R,20190406,Charleston,SF,,,Clay,Julie Kjendlie,3,1,KleineBiere
+20190405-W-Monterrey-R16-Angelique_Kerber-Karolina_Muchova,Angelique Kerber,Karolina Muchova,L,R,20190405,Monterrey,R16,,,Hard,Pablo Rodriguez,3,1,Rorschach
 20190405-W-Madrid-R64-Naomi_Osaka-Dominika_Cibulkova,Naomi Osaka,Dominika Cibulkova,R,R,20190405,Madrid,R64,11:10,Centre,Clay,Pierre Bacchi,3,1,Zindaras
 20190405-W-Charleston-QF-Madison_Keys-Sloane_Stephens,Madison Keys,Sloane Stephens,R,R,20190405,Charleston,QF,,Billie Jean King Court,Clay,Julie Kjendlie,3,1,ojustino
 20190405-W-Charleston-QF-Caroline_Wozniacki-Maria_Sakkari,Caroline Wozniacki,Maria Sakkari,R,R,20190405,Charleston,QF,,,Clay,Marija Cicak,3,1,KleineBiere
@@ -3056,6 +3165,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20180122-W-Australian_Open-R16-Su_Wei_Hsieh-Angelique_Kerber,Su Wei Hsieh,Angelique Kerber,R,L,20180122,Australian Open,R16,1:00 PM,Rod Laver Arena,Hard,Simon Cannavan,3,1,MaGav
 20180122-W-Australian_Open-QF-Elina_Svitolina-Elise_Mertens,Elina Svitolina,Elise Mertens,R,R,20180122,Australian Open,QF,1:10 PM,Rod Laver Arena,Hard,Juan Zhang,3,0,Lowell
 20180121-W-Australian_Open-R16-Caroline_Wozniacki-Magdalena_Rybarikova,Caroline Wozniacki,Magdalena Rybarikova,R,R,20180121,Australian Open,R16,,,Hard,,3,1,KleineBiere
+20180120-W-Australian_Open-R32-Maria_Sharapova-Angelique_Kerber,Maria Sharapova,Angelique Kerber,R,L,20180120,Australian Open,R32,,Rod Laver Arena,Hard,,3,0,Rorschach
 20180119-W-Australian_Open-R32-Elina_Svitolina-Marta_Kostyuk,Elina Svitolina,Marta Kostyuk,R,R,20180119,Australian Open,R32,1:45PM,Rod Laver Arena,Hard,,3,1,Lowell
 20180119-W-Australian_Open-R32-Caroline_Wozniacki-Kiki_Bertens,Caroline Wozniacki,Kiki Bertens,R,R,20180119,Australian Open,R32,,,Hard,,3,0,KleineBiere
 20180117-W-Australian_Open-R64-Elina_Svitolina-Katerina_Siniakova,Elina Svitolina,Katerina Siniakova,R,R,20180117,Australian Open,R64,11:15 AM,Rod Laver Arena,Hard,Louise Azemar Engzell,3,0,Lowell
@@ -3086,6 +3196,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20170902-W-US_Open-R32-Daria_Kasatkina-Jelena_Ostapenko,Daria Kasatkina,Jelena Ostapenko,R,R,20170902,US Open,R32,,Louis Armstrong Stadium,Hard,,3,1,Isaac
 20170901-W-US_Open-R32-Maria_Sharapova-Sofia_Kenin,Maria Sharapova,Sofia Kenin,R,R,20170901,US Open,R32,,,Hard,,3,1,Isaac
 20170901-W-ITF_Dunakeszi-QF-Dayana_Yastremska-Anna_Bondar,Dayana Yastremska,Anna Bondar,R,R,20170901,ITF Dunakeszi,QF,13:15,,Clay,,3,1,Zindaras
+20170826-W-New_Haven-F-Dominika_Cibulkova-Daria_Saville,Dominika Cibulkova,Daria Saville,R,R,20170826,New Haven,F,,,Hard,Mariana Alves,3,1,lilacaramels
 20170815-W-Cincinnati-R32-Simona_Halep-Taylor_Townsend,Simona Halep,Taylor Townsend,R,L,20170815,Cincinnati,R32,,,Hard,,3,1,Isaac
 20170813-W-Toronto-F-Caroline_Wozniacki-Elina_Svitolina,Caroline Wozniacki,Elina Svitolina,R,R,20170813,Toronto,F,2.00pm,Centre,Hard,Maria Cicak,3,1,Edo
 20170812-W-Toronto-SF-Elina_Svitolina-Simona_Halep,Elina Svitolina,Simona Halep,R,R,20170812,Toronto,SF,6:10 pm,Centre,Hard,,3,1,Lowell
@@ -3183,6 +3294,8 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20160928-W-Wuhan-R16-Agnieszka_Radwanska-Caroline_Wozniacki,Agnieszka Radwanska,Caroline Wozniacki,R,R,20160928,Wuhan,R16,,,Hard,,3,1,Isaac
 20160924-W-ITF_Saint_Petersburg-F-Natalia_Vikhlyantseva-Donna_Vekic,Natalia Vikhlyantseva,Donna Vekic,R,R,20160924,ITF Saint Petersburg,F,,Court 1,Hard,,3,1,Lowell
 20160916-W-ITF_Biarritz-QF-Carina_Witthoeft-Rebecca_Sramkova,Carina Witthoeft,Rebecca Sramkova,R,R,20160916,ITF Biarritz,QF,,Court Central,Clay,,3,1,Lowell
+20160906-W-US_Open-QF-Angelique_Kerber-Roberta_Vinci,Angelique Kerber,Roberta Vinci,L,R,20160906,US Open,QF,,,Hard,,3,1,Rorschach
+20160906-W-US_Open-QF-Anastasija_Sevastova-Caroline_Wozniacki,Anastasija Sevastova,Caroline Wozniacki,R,R,20160906,US Open,QF,,,Hard,,3,1,Rorschach
 20160904-W-US_Open-R16-Caroline_Wozniacki-Madison_Keys,Caroline Wozniacki,Madison Keys,R,R,20160904,US Open,R16,,Centre,Hard,,3,1,KleineBiere
 20160902-W-US_Open-R32-Elina_Svitolina-Petra_Kvitova,Elina Svitolina,Petra Kvitova,R,L,20160902,US Open,R32,,Louis Armstrong Stadium,Hard,,3,1,Lowell
 20160831-W-US_Open-R64-Caroline_Wozniacki-Svetlana_Kuznetsova,Caroline Wozniacki,Svetlana Kuznetsova,R,R,20160831,US Open,R64,,,Hard,,3,1,KleineBiere
@@ -3526,7 +3639,9 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20140925-W-Wuhan-QF-Elina_Svitolina-Angelique_Kerber,Elina Svitolina,Angelique Kerber,R,L,20140925,Wuhan,QF,,Main,Hard,,3,1,Lowell
 20140924-W-Wuhan-R16-Eugenie_Bouchard-Alison_Riske_Amritraj,Eugenie Bouchard,Alison Riske Amritraj,R,R,20140924,Wuhan,R16,,,Hard,,3,1,Lowell
 20140924-W-Wuhan-R16-Caroline_Wozniacki-Casey_Dellacqua,Caroline Wozniacki,Casey Dellacqua,R,L,20140924,Wuhan,R16,,,Hard,,3,1,KleineBiere
+20140921-W-Tokyo-F-Caroline_Wozniacki-Ana_Ivanovic,Caroline Wozniacki,Ana Ivanovic,R,R,20140921,Tokyo,F,,,Hard,,3,1,Rorschach
 20140921-W-Guangzhou-F-Alize_Cornet-Monica_Niculescu,Alize Cornet,Monica Niculescu,R,R,20140921,Guangzhou,F,,,Hard,,3,1,pvtennis
+20140920-W-Tokyo-SF-Caroline_Wozniacki-Garbine_Muguruza,Caroline Wozniacki,Garbine Muguruza,R,R,20140920,Tokyo,SF,,,Hard,,3,1,Isaac
 20140919-W-Tokyo-QF-Caroline_Wozniacki-Carla_Suarez_Navarro,Caroline Wozniacki,Carla Suarez Navarro,R,R,20140919,Tokyo,QF,,,Hard,Emmanuel Joseph,3,1,KleineBiere
 20140919-W-Tokyo-QF-Ana_Ivanovic-Lucie_Safarova,Ana Ivanovic,Lucie Safarova,R,L,20140919,Tokyo,QF,,Center,Hard,,3,1,Lowell
 20140918-W-Tokyo-R16-Garbine_Muguruza-Jelena_Jankovic,Garbine Muguruza,Jelena Jankovic,R,R,20140918,Tokyo,R16,,Center,Hard,,3,1,Lowell
@@ -3610,6 +3725,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20140419-W-Fed_Cup_World_Group_SF-RR-Sara_Errani-Lucie_Safarova,Sara Errani,Lucie Safarova,R,L,20140419,Fed Cup World Group SF,RR,,,Hard,,3,1,pavel
 20140405-W-Monterrey-SF-Caroline_Wozniacki-Ana_Ivanovic,Caroline Wozniacki,Ana Ivanovic,R,R,20140405,Monterrey,SF,,,Hard,,3,1,Amy
 20140404-W-Charleston-QF-Sara_Errani-Belinda_Bencic,Sara Errani,Belinda Bencic,R,R,20140404,Charleston,QF,,Billy Jean King,Clay,,3,1,Lowell
+20140325-W-Miami-QF-Serena_Williams-Angelique_Kerber,Serena Williams,Angelique Kerber,R,L,20140325,Miami,QF,,,Hard,Kader Nouni,3,1,Rorschach
 20140325-W-Miami-QF-Maria_Sharapova-Petra_Kvitova,Maria Sharapova,Petra Kvitova,R,L,20140325,Miami,QF,1:22 PM,,Hard,,3,1,Lowell
 20140320-W-Miami-R64-Shuai_Peng-Angelique_Kerber,Shuai Peng,Angelique Kerber,R,L,20140320,Miami,R64,,Stadium,Hard,,3,1,Lowell
 20140317-W-Miami-R32-Caroline_Wozniacki-Sloane_Stephens,Caroline Wozniacki,Sloane Stephens,R,R,20140317,Miami,R32,,,Hard,Marija Cicak,3,1,Amy
@@ -3632,6 +3748,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20140113-W-Australian_Open_Q-Q2-Carina_Witthoeft-Anastasia_Rodionova,Carina Witthoeft,Anastasia Rodionova,R,R,20140113,Australian Open Q,Q2,,,Hard,,3,1,Amy
 20140113-W-Australian_Open-R64-Alla_Kudryavtseva-Angelique_Kerber,Alla Kudryavtseva,Angelique Kerber,R,L,20140113,Australian Open,R64,,,Hard,,3,1,Amy
 20140113-W-Australian_Open-R128-Venus_Williams-Kate_Makarova,Venus Williams,Kate Makarova,R,L,20140113,Australian Open,R128,11:00 AM,Margaret Court Arena,Hard,,3,0,Amy
+20140113-W-Australian_Open-R128-Ashleigh_Barty-Serena_Williams,Ashleigh Barty,Serena Williams,R,R,20140113,Australian Open,R128,,,Hard,,3,0,Rorschach
 20140113-W-Australian_Open-R128-Ana_Konjuh-Na_Li,Ana Konjuh,Na Li,R,R,20140113,Australian Open,R128,,Hisense,Hard,,3,1,Lowell
 20140110-W-Sydney-F-Tsvetana_Pironkova-Angelique_Kerber,Tsvetana Pironkova,Angelique Kerber,R,L,20140110,Sydney,F,,,Hard,,3,1,Backstop5
 20140110-W-Hobart-SF-Estrella_Cabeza_Candela-Garbine_Muguruza,Estrella Cabeza Candela,Garbine Muguruza,R,R,20140110,Hobart,SF,,,Hard,,3,1,Isaac
@@ -3721,10 +3838,12 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20121023-W-Luxembourg-QF-Andrea_Petkovic-Ksenia_Pervak,Andrea Petkovic,Ksenia Pervak,R,L,20121023,Luxembourg,QF,,,Hard,,3,1,Amy
 20121021-W-Moscow-F-Caroline_Wozniacki-Samantha_Stosur,Caroline Wozniacki,Samantha Stosur,R,R,20121021,Moscow,F,,,Hard,Kader Nouni,3,1,KleineBiere
 20121007-W-Beijing-F-Maria_Sharapova-Victoria_Azarenka,Maria Sharapova,Victoria Azarenka,R,R,20121007,Beijing,F,,,Hard,,3,1,Amy
+20121005-W-Beijing-QF-Angelique_Kerber-Maria_Sharapova,Angelique Kerber,Maria Sharapova,L,R,20121005,Beijing,QF,,,Hard,Eva Asderaki,3,1,lilacaramels
 20120907-W-US_Open-SF-Serena_Williams-Sara_Errani,Serena Williams,Sara Errani,R,R,20120907,US Open,SF,,Arthur Ashe Stadium,Hard,Marija Cicak,3,1,Salvo
 20120902-W-US_Open-R16-Andrea_Hlavackova-Serena_Williams,Andrea Hlavackova,Serena Williams,R,R,20120902,US Open,R16,,Arthur Ashe Stadium,Hard,,3,1,Isaac
 20120829-W-US_Open-R64-Maria_Sharapova-Lourdes_Dominguez_Lino,Maria Sharapova,Lourdes Dominguez Lino,R,R,20120829,US Open,R64,,,Hard,,3,1,Isaac
 20120828-W-US_Open-R128-Venus_Williams-Bethanie_Mattek_Sands,Venus Williams,Bethanie Mattek Sands,R,R,20120828,US Open,R128,,,Hard,,3,1,alexstrout
+20120817-W-Cincinnati-QF-Serena_Williams-Angelique_Kerber,Serena Williams,Angelique Kerber,R,L,20120817,Cincinnati,QF,,,Hard,,3,1,Rorschach
 20120810-W-Montreal-R16-Marion_Bartoli-Petra_Kvitova,Marion Bartoli,Petra Kvitova,R,L,20120810,Montreal,R16,12:15 PM,,Hard,,3,1,Lowell
 20120804-W-Olympics-F-Serena_Williams-Maria_Sharapova,Serena Williams,Maria Sharapova,R,R,20120804,Olympics,F,,Centre,Grass,,3,0,Lowell
 20120804-W-Olympics-BR-Victoria_Azarenka-Maria_Kirilenko,Victoria Azarenka,Maria Kirilenko,R,R,20120804,Olympics,BR,,1,Grass,Mariana Alves,3,0,Salvo
@@ -3744,6 +3863,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20120728-W-Olympics-R64-Vera_Zvonareva-Sofia_Arvidsson,Vera Zvonareva,Sofia Arvidsson,R,R,20120728,Olympics,R64,,14,Grass,James Keothavong,3,0,Salvo
 20120728-W-Olympics-R64-Ana_Ivanovic-Christina_Mchale,Ana Ivanovic,Christina Mchale,R,R,20120728,Olympics,R64,,4,Grass,Louise Engzell,3,0,Salvo
 20120723-W-Baku-R32-Qiang_Wang-Mandy_Minella,Qiang Wang,Mandy Minella,R,R,20120723,Baku,R32,,,Hard,,3,1,Amy
+20120702-W-Wimbledon-R16-Kim_Clijsters-Angelique_Kerber,Kim Clijsters,Angelique Kerber,R,L,20120702,Wimbledon,R16,3:05 PM,,Grass,,3,0,Rorschach
 20120630-W-Wimbledon-R32-Petra_Kvitova-Varvara_Lepchenko,Petra Kvitova,Varvara Lepchenko,L,L,20120630,Wimbledon,R32,,No. 1,Grass,Kerrilyn Cramer,3,0,Lowell
 20120623-W-s_Hertogenbosch-F-Nadia_Petrova-Urszula_Radwanska,Nadia Petrova,Urszula Radwanska,R,R,20120623,s Hertogenbosch,F,,Centre,Grass,Gianluca Moscarella,3,1,tsitsi
 20120610-W-Roland_Garros-F-Maria_Sharapova-Sara_Errani,Maria Sharapova,Sara Errani,R,R,20120610,Roland Garros,F,3:00 PM,Philippe Chatrier,Clay,Alison Lang,3,0,Edo
@@ -3765,6 +3885,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20120128-W-Australian_Open-F-Victoria_Azarenka-Maria_Sharapova,Victoria Azarenka,Maria Sharapova,R,R,20120128,Australian Open,F,,Rod Laver Arena,Hard,Kerrilyn Cramer,3,0,Palaver
 20120126-W-Australian_Open-SF-Petra_Kvitova-Maria_Sharapova,Petra Kvitova,Maria Sharapova,L,R,20120126,Australian Open,SF,5pm,Rod Laver Arena,Hard,Enric Molina,3,0,Edo
 20120124-W-Australian_Open-QF-Caroline_Wozniacki-Kim_Clijsters,Caroline Wozniacki,Kim Clijsters,R,R,20120124,Australian Open,QF,,Rod Laver Arena,Hard,,3,0,chsv
+20120124-W-Australian_Open-QF-Agnieszka_Radwanska-Victoria_Azarenka,Agnieszka Radwanska,Victoria Azarenka,R,R,20120124,Australian Open,QF,,,Hard,,3,0,Rorschach
 20120122-W-Australian_Open-R16-Kim_Clijsters-Na_Li,Kim Clijsters,Na Li,R,R,20120122,Australian Open,R16,,Rod Laver Arena,Hard,Carlos Ramos,3,0,ojustino
 20120122-W-Australian_Open-R16-Jelena_Jankovic-Caroline_Wozniacki,Jelena Jankovic,Caroline Wozniacki,R,R,20120122,Australian Open,R16,9:15 PM,Rod Laver Arena,Hard,Marija Cicak,3,0,KleineBiere
 20120120-W-Australian_Open-R32-Caroline_Wozniacki-Monica_Niculescu,Caroline Wozniacki,Monica Niculescu,R,R,20120120,Australian Open,R32,1:00 PM,,Hard,Emmanuel Joseph,3,0,KleineBiere
@@ -3819,6 +3940,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20101027-W-WTA_Championships-RR-Jelena_Jankovic-Kim_Clijsters,Jelena Jankovic,Kim Clijsters,R,R,20101027,WTA Championships,RR,7:45 PM,,Hard,Kader Nouni,3,1,KleineBiere
 20101026-W-WTA_Championships-RR-Francesca_Schiavone-Samantha_Stosur,Francesca Schiavone,Samantha Stosur,R,R,20101026,WTA Championships,RR,,,Hard,Kader Nouni,3,1,KleineBiere
 20101026-W-WTA_Championships-RR-Caroline_Wozniacki-Elena_Dementieva,Caroline Wozniacki,Elena Dementieva,R,R,20101026,WTA Championships,RR,,,Hard,,3,1,KleineBiere
+20101019-W-Moscow-R32-Elena_Vesnina-Flavia_Pennetta,Elena Vesnina,Flavia Pennetta,R,R,20101019,Moscow,R32,,,Hard,,3,1,chsv
 20101008-W-Beijing-QF-Caroline_Wozniacki-Ana_Ivanovic,Caroline Wozniacki,Ana Ivanovic,R,R,20101008,Beijing,QF,,,Hard,,3,1,KleineBiere
 20101007-W-Beijing-R16-Caroline_Wozniacki-Petra_Kvitova,Caroline Wozniacki,Petra Kvitova,R,L,20101007,Beijing,R16,7:45 PM,Centre,Hard,Kader Nouni,3,1,KleineBiere
 20101005-W-Beijing-R32-Na_Li-Alisa_Kleybanova,Na Li,Alisa Kleybanova,R,R,20101005,Beijing,R32,,,Hard,,3,1,Isaac
@@ -3829,11 +3951,19 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20100605-W-Roland_Garros-F-Samantha_Stosur-Francesca_Schiavone,Samantha Stosur,Francesca Schiavone,R,R,20100605,Roland Garros,F,3:00 PM,Philippe Chatrier,Clay,Damien Dumusois,3,0,Edo
 20100603-W-Roland_Garros-SF-Samantha_Stosur-Jelena_Jankovic,Samantha Stosur,Jelena Jankovic,R,R,20100603,Roland Garros,SF,2:10 PM,Philippe Chatrier,Clay,Louise Engzell,3,0,tsitsi
 20100603-W-Roland_Garros-SF-Francesca_Schiavone-Elena_Dementieva,Francesca Schiavone,Elena Dementieva,R,R,20100603,Roland Garros,SF,,Centre,Clay,Alison Lang,3,0,Palaver
+20100602-W-Roland_Garros-QF-Samantha_Stosur-Serena_Williams,Samantha Stosur,Serena Williams,R,R,20100602,Roland Garros,QF,,Philippe Chatrier,Clay,Mariana Alves,3,0,lilacaramels
 20100601-W-Roland_Garros-QF-Nadia_Petrova-Elena_Dementieva,Nadia Petrova,Elena Dementieva,R,R,20100601,Roland Garros,QF,,Lenglen,Clay,,3,0,chsv
 20100530-W-Roland_Garros-R16-Chanelle_Scheepers-Elena_Dementieva,Chanelle Scheepers,Elena Dementieva,R,R,20100530,Roland Garros,R16,,Chatrier,Clay,,3,0,chsv
 20100524-W-Roland_Garros-R128-Petra_Martic-Elena_Dementieva,Petra Martic,Elena Dementieva,R,R,20100524,Roland Garros,R128,,,Clay,,3,0,chsv
 20100508-W-Rome-F-Maria_Jose_Martinez_Sanchez-Jelena_Jankovic,Maria Jose Martinez Sanchez,Jelena Jankovic,L,R,20100508,Rome,F,,Centrale,Clay,Eva Asderaki,3,1,Salvo
 20100502-W-Stuttgart-F-Samantha_Stosur-Justine_Henin,Samantha Stosur,Justine Henin,R,R,20100502,Stuttgart,F,16:10,Centre,Clay,Kader Nouni,3,1,tsitsi
+20100501-W-Stuttgart-SF-Shahar_Peer-Justine_Henin,Shahar Peer,Justine Henin,R,R,20100501,Stuttgart,SF,,,Clay,,3,1,lilacaramels
+20100430-W-Stuttgart-QF-Jelena_Jankovic-Justine_Henin,Jelena Jankovic,Justine Henin,R,R,20100430,Stuttgart,QF,,,Clay,Lynn Welch,3,1,lilacaramels
+20100427-W-Stuttgart-R16-Yanina_Wickmayer-Justine_Henin,Yanina Wickmayer,Justine Henin,R,R,20100427,Stuttgart,R16,,,Clay,Kader Nouni,3,1,lilacaramels
+20100425-W-Stuttgart-QF-Justine_Henin-Julia_Goerges,Justine Henin,Julia Goerges,R,R,20100425,Stuttgart,QF,,,Clay,Louise Engzell,3,1,lilacaramels
+20100418-W-Charleston-F-Samantha_Stosur-Vera_Zvonareva,Samantha Stosur,Vera Zvonareva,R,R,20100418,Charleston,F,,,Clay,,3,1,lilacaramels
+20100416-W-Charleston-QF-Samantha_Stosur-Shuai_Peng,Samantha Stosur,Shuai Peng,R,R,20100416,Charleston,QF,,,Clay,Kader Nouni,3,1,lilacaramels
+20100415-W-Charleston-R16-Patty_Schnyder-Caroline_Wozniacki,Patty Schnyder,Caroline Wozniacki,L,R,20100415,Charleston,R16,,,Clay,Lynn Welch,3,1,lilacaramels
 20100401-W-Miami-QF-Kim_Clijsters-Samantha_Stosur,Kim Clijsters,Samantha Stosur,R,R,20100401,Miami,QF,,,Hard,,3,1,chsv
 20100331-W-Miami-R16-Kim_Clijsters-Victoria_Azarenka,Kim Clijsters,Victoria Azarenka,R,R,20100331,Miami,R16,,,Hard,,3,1,chsv
 20100214-W-Paris-F-Lucie_Safarova-Elena_Dementieva,Lucie Safarova,Elena Dementieva,L,R,20100214,Paris,F,,,Hard,Kader Nouni,3,1,chsv
@@ -3876,6 +4006,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20090207-W-Fed_Cup_World_Group_R1-RR-Shuai_Zhang-Elena_Dementieva,Shuai Zhang,Elena Dementieva,R,R,20090207,Fed Cup World Group R1,RR,,,Hard,,3,1,chsv
 20090207-W-Fed_Cup_WG_R1-RR-Flavia_Pennetta-Amelie_Mauresmo,Flavia Pennetta,Amelie Mauresmo,R,R,20090207,Fed Cup WG R1,RR,,Palais des Sports,Hard,Louise Engzell,3,0,Salvo
 20090131-W-Australian_Open-F-Serena_Williams-Dinara_Safina,Serena Williams,Dinara Safina,R,R,20090131,Australian Open,F,8:00 PM,Centre,Hard,,3,0,Edo
+20090128-W-Australian_Open-QF-Serena_Williams-Svetlana_Kuznetsova,Serena Williams,Svetlana Kuznetsova,R,R,20090128,Australian Open,QF,,,Hard,,3,1,Rorschach
 20090128-W-Australian_Open-QF-Carla_Suarez_Navarro-Elena_Dementieva,Carla Suarez Navarro,Elena Dementieva,R,R,20090128,Australian Open,QF,,,Hard,Kader Nouni,3,1,chsv
 20090126-W-Australian_Open-R16-Dominika_Cibulkova-Elena_Dementieva,Dominika Cibulkova,Elena Dementieva,R,R,20090126,Australian Open,R16,,,Hard,,3,0,chsv
 20090125-W-Australian_Open-R16-Jelena_Dokic-Alisa_Kleybanova,Jelena Dokic,Alisa Kleybanova,R,R,20090125,Australian Open,R16,,,Hard,,3,0,Isaac
@@ -3891,6 +4022,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20080816-W-Olympics-SF-Na_Li-Dinara_Safina,Na Li,Dinara Safina,R,R,20080816,Olympics,SF,,Beijing,Hard,Kader Nouni,3,0,tsitsi
 20080806-W-US_Open-F-Serena_Williams-Jelena_Jankovic,Serena Williams,Jelena Jankovic,R,R,20080806,US Open,F,,Arthur Ashe Stadium,Hard,,3,1,Palaver
 20080705-W-Wimbledon-F-Venus_Williams-Serena_Williams,Venus Williams,Serena Williams,R,R,20080705,Wimbledon,F,3:00 PM,Centre,Grass,Carlos Ramos,3,0,Edo
+20080628-W-Wimbledon-R32-Caroline_Wozniacki-Jelena_Jankovic,Caroline Wozniacki,Jelena Jankovic,R,R,20080628,Wimbledon,R32,,Centre,Grass,Eva Asderaki,3,0,lilacaramels
 20080607-W-Roland_Garros-F-Dinara_Safina-Ana_Ivanovic,Dinara Safina,Ana Ivanovic,R,R,20080607,Roland Garros,F,,Philippe Chatrier,Clay,Emmanuel Joseph,3,0,Salvo
 20080604-W-Roland_Garros-QF-Dinara_Safina-Elena_Dementieva,Dinara Safina,Elena Dementieva,R,R,20080604,Roland Garros,QF,,,Clay,,3,0,chsv
 20080602-W-Roland_Garros-R16-Dinara_Safina-Maria_Sharapova,Dinara Safina,Maria Sharapova,R,R,20080602,Roland Garros,R16,1:20 PM,Suzanne Lenglen,Clay,Alison Lang,3,0,ojustino
@@ -3905,6 +4037,8 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20080120-W-Australian_Open-R16-Maria_Sharapova-Elena_Dementieva,Maria Sharapova,Elena Dementieva,R,R,20080120,Australian Open,R16,,,Hard,,3,0,chsv
 20080120-W-Australian_Open-R16-Caroline_Wozniacki-Ana_Ivanovic,Caroline Wozniacki,Ana Ivanovic,R,R,20080120,Australian Open,R16,,,Hard,,3,0,Isaac
 20080116-W-Australian_Open-R64-Olga_Puchkova-Justine_Henin,Olga Puchkova,Justine Henin,R,R,20080116,Australian Open,R64,,,Hard,,3,0,Isaac
+20080112-W-Sydney-F-Svetlana_Kuznetsova-Justine_Henin,Svetlana Kuznetsova,Justine Henin,R,R,20080112,Sydney,F,,,Hard,,3,1,chsv
+20071110-W-WTA_Tour_Championships-SF-Anna_Chakvetadze-Maria_Sharapova,Anna Chakvetadze,Maria Sharapova,R,R,20071110,WTA Tour Championships,SF,,,Hard,,3,1,chsv
 20071110-W-WTA_Tour_Championships-SF-Ana_Ivanovic-Justine_Henin,Ana Ivanovic,Justine Henin,R,R,20071110,WTA Tour Championships,SF,,,Hard,,3,1,chsv
 20071105-W-WTA_Tour_Championships-RR-Justine_Henin-Anna_Chakvetadze,Justine Henin,Anna Chakvetadze,R,R,20071105,WTA Tour Championships,RR,,,Hard,Alison Lang,3,1,chsv
 20071028-W-Linz-F-Daniela_Hantuchova-Patty_Schnyder,Daniela Hantuchova,Patty Schnyder,R,L,20071028,Linz,F,,,Hard,,3,1,chsv
@@ -3915,6 +4049,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20070901-W-US_Open-R32-Agnieszka_Radwanska-Maria_Sharapova,Agnieszka Radwanska,Maria Sharapova,R,R,20070901,US Open,R32,,Arthur Ashe,Hard,,3,1,Sumit
 20070831-W-US_Open-R32-Justine_Henin-Kate_Makarova,Justine Henin,Kate Makarova,R,L,20070831,US Open,R32,,,Hard,,3,1,Isaac
 20070829-W-US_Open-R64-Tsvetana_Pironkova-Justine_Henin,Tsvetana Pironkova,Justine Henin,R,R,20070829,US Open,R64,,Louis Armstrong Stadium,Hard,,3,1,Isaac
+20070729-W-Stanford-F-Anna_Chakvetadze-Sania_Mirza,Anna Chakvetadze,Sania Mirza,R,R,20070729,Stanford,F,,,Hard,,3,1,chsv
 20070708-W-Wimbledon-F-Venus_Williams-Marion_Bartoli,Venus Williams,Marion Bartoli,R,R,20070708,Wimbledon,F,14:00:00,Centre,Grass,Alison Lang,3,0,Edo
 20070623-W-Eastbourne-SF-Justine_Henin-Marion_Bartoli,Justine Henin,Marion Bartoli,R,R,20070623,Eastbourne,SF,,,Grass,,3,1,Isaac
 20070623-W-Eastbourne-F-Amelie_Mauresmo-Justine_Henin,Amelie Mauresmo,Justine Henin,R,R,20070623,Eastbourne,F,,,Grass,,3,1,ojustino
@@ -3926,14 +4061,18 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20070527-W-Roland_Garros-R128-Justine_Henin-Elena_Vesnina,Justine Henin,Elena Vesnina,R,R,20070527,Roland Garros,R128,,,Clay,,3,0,chsv
 20070506-W-Warsaw-F-Alona_Bondarenko-Justine_Henin,Alona Bondarenko,Justine Henin,R,R,20070506,Warsaw,F,,,Clay,,3,1,Isaac
 20070408-W-Amelia_Island-F-Nadia_Petrova-Tatiana_Golovin,Nadia Petrova,Tatiana Golovin,R,R,20070408,Amelia Island,F,,Centre,Clay,Lynn Welch,3,1,tsitsi
+20070224-W-Dubai-F-Amelie_Mauresmo-Justine_Henin,Amelie Mauresmo,Justine Henin,R,R,20070224,Dubai,F,,,Hard,Adel Aref,3,1,chsv
 20070203-W-Tokyo-SF-Martina_Hingis-Elena_Dementieva,Martina Hingis,Elena Dementieva,R,R,20070203,Tokyo,SF,,,Hard,,3,1,chsv
 20070127-W-Australian_Open-F-Serena_Williams-Maria_Sharapova,Serena Williams,Maria Sharapova,R,R,20070127,Australian Open,F,8:00 PM,Rod Laver Arena,Hard,,3,0,Edo
 20070124-W-Australian_Open-QF-Kim_Clijsters-Martina_Hingis,Kim Clijsters,Martina Hingis,R,R,20070124,Australian Open,QF,,,Hard,,3,0,chsv
+20070122-W-Australian_Open-R16-Patty_Schnyder-Anna_Chakvetadze,Patty Schnyder,Anna Chakvetadze,L,R,20070122,Australian Open,R16,,,Hard,,3,0,chsv
 20070117-W-Australian_Open-R64-Martina_Hingis-Alla_Kudryavtseva,Martina Hingis,Alla Kudryavtseva,R,R,20070117,Australian Open,R64,,Vodafone Arena,Hard,,3,1,Isaac
 20070116-W-Australian_Open-R128-Martina_Hingis-Nathalie_Dechy,Martina Hingis,Nathalie Dechy,R,R,20070116,Australian Open,R128,,,Hard,,3,0,Isaac
+20070113-W-Sydney-F-Kim_Clijsters-Jelena_Jankovic,Kim Clijsters,Jelena Jankovic,R,R,20070113,Sydney,F,,,Hard,,3,1,chsv
 20061108-W-WTA_Tour_Championships-RR-Kim_Clijsters-Maria_Sharapova,Kim Clijsters,Maria Sharapova,R,R,20061108,WTA Tour Championships,RR,,,Hard,,3,1,chsv
 20061108-W-WTA_Championships-RR-Nadia_Petrova-Martina_Hingis,Nadia Petrova,Martina Hingis,R,R,20061108,WTA Championships,RR,,Madrid,Hard,Alison Lang,3,1,tsitsi
 20061014-W-Moscow-SF-Elena_Dementieva-Anna_Chakvetadze,Elena Dementieva,Anna Chakvetadze,R,R,20061014,Moscow,SF,,,Hard,,3,1,chsv
+20061008-W-Stuttgart-F-Nadia_Petrova-Tatiana_Golovin,Nadia Petrova,Tatiana Golovin,R,R,20061008,Stuttgart,F,,,Hard,,3,1,lilacaramels
 20061006-W-Stuttgart-QF-Tatiana_Golovin-Michaella_Krajicek,Tatiana Golovin,Michaella Krajicek,R,R,20061006,Stuttgart,QF,,,Hard,,3,1,Isaac
 20060917-W-Fed_Cup_World_Group_F-RR-Justine_Henin-Francesca_Schiavone,Justine Henin,Francesca Schiavone,R,R,20060917,Fed Cup World Group F,RR,,Spiroudome,Hard,,3,0,1HandBH
 20060908-W-US_Open-SF-Amelie_Mauresmo-Maria_Sharapova,Amelie Mauresmo,Maria Sharapova,R,R,20060908,US Open,SF,,Ashe,Hard,Alison Lang,3,1,MaGav
@@ -3983,6 +4122,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20050701-W-Wimbledon-SF-Amelie_Mauresmo-Lindsay_Davenport,Amelie Mauresmo,Lindsay Davenport,R,R,20050701,Wimbledon,SF,,1,Grass,Christina Olausson,3,0,MaGav
 20050628-W-Wimbledon-QF-Venus_Williams-Mary_Pierce,Venus Williams,Mary Pierce,R,R,20050628,Wimbledon,QF,,Centre,Grass,,3,1,ojustino
 20050628-W-Wimbledon-QF-Amelie_Mauresmo-Anastasia_Myskina,Amelie Mauresmo,Anastasia Myskina,R,R,20050628,Wimbledon,QF,,,Grass,,3,0,chsv
+20050627-W-Wimbledon-R16-Kim_Clijsters-Lindsay_Davenport,Kim Clijsters,Lindsay Davenport,R,R,20050627,Wimbledon,R16,,,Grass,Sandra De Jenken,3,1,chsv
 20050604-W-Roland_Garros-F-Mary_Pierce-Justine_Henin,Mary Pierce,Justine Henin,R,R,20050604,Roland Garros,F,,Court Philippe Chatrier,Clay,,3,0,1HandBH
 20050531-W-Roland_Garros-QF-Maria_Sharapova-Justine_Henin,Maria Sharapova,Justine Henin,R,R,20050531,Roland Garros,QF,,,Clay,,3,0,chsv
 20050530-W-Roland_Garros-R16-Svetlana_Kuznetsova-Justine_Henin,Svetlana Kuznetsova,Justine Henin,R,R,20050530,Roland Garros,R16,,,Clay,,3,0,chsv
@@ -4015,6 +4155,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20040411-W-Amelia_Island-F-Amelie_Mauresmo-Lindsay_Davenport,Amelie Mauresmo,Lindsay Davenport,R,R,20040411,Amelia Island,F,,Centre,Clay,Lynn Welch,3,1,tsitsi
 20040330-W-Miami-QF-Elena_Dementieva-Venus_Williams,Elena Dementieva,Venus Williams,R,R,20040330,Miami,QF,,Stadium,Hard,,3,1,chsv
 20040228-W-Dubai-F-Svetlana_Kuznetsova-Justine_Henin,Svetlana Kuznetsova,Justine Henin,R,R,20040228,Dubai,F,,,Hard,,3,1,chsv
+20040220-W-Memphis-QF-Lisa_Raymond-Lindsay_Lee_Waters,Lisa Raymond,Lindsay Lee Waters,R,R,20040220,Memphis,QF,,,Hard,,3,1,lilacaramels
 20040131-W-Australian_Open-F-Kim_Clijsters-Justine_Henin,Kim Clijsters,Justine Henin,R,R,20040131,Australian Open,F,,Rod Laver Arena,Hard,,3,0,Edo
 20031120-W-Fed_Cup_World_Group_SF-RR-Anastasia_Myskina-Amelie_Mauresmo,Anastasia Myskina,Amelie Mauresmo,R,R,20031120,Fed Cup World Group SF,RR,,Olympic Stadium,Hard,Christina Olausson,3,0,ojustino
 20031107-W-WTA_Tour_Championships-RR-Elena_Dementieva-Chanda_Rubin,Elena Dementieva,Chanda Rubin,R,R,20031107,WTA Tour Championships,RR,,,Hard,,3,1,chsv
@@ -4039,14 +4180,17 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20030603-W-Roland_Garros-QF-Justine_Henin-Chanda_Rubin,Justine Henin,Chanda Rubin,R,R,20030603,Roland Garros,QF,,,Clay,,3,1,chsv
 20030327-W-Miami-QF-Kim_Clijsters-Jelena_Dokic,Kim Clijsters,Jelena Dokic,R,R,20030327,Miami,QF,,,Hard,,3,1,chsv
 20030316-W-Indian_Wells-F-Kim_Clijsters-Lindsay_Davenport,Kim Clijsters,Lindsay Davenport,R,R,20030316,Indian Wells,F,,,Hard,,3,1,chsv
+20030302-W-Scottsdale-F-Kim_Clijsters-Ai_Sugiyama,Kim Clijsters,Ai Sugiyama,R,R,20030302,Scottsdale,F,,,Hard,,3,1,chsv
 20030301-W-Scottsdale-SF-Meghann_Shaughnessy-Kim_Clijsters,Meghann Shaughnessy,Kim Clijsters,R,R,20030301,Scottsdale,SF,,,Hard,,3,1,chsv
 20030222-W-Dubai-F-Monica_Seles-Justine_Henin,Monica Seles,Justine Henin,L,R,20030222,Dubai,F,19:10,Centre,Hard,,3,1,1HandBH
 20030125-W-Australian_Open-F-Serena_Williams-Venus_Williams,Serena Williams,Venus Williams,R,R,20030125,Australian Open,F,8:00 PM,Rod Laver Arena,Hard,,3,0,Edo
+20030124-W-Australian_Open-QF-Meghann_Shaughnessy-Serena_Williams,Meghann Shaughnessy,Serena Williams,R,R,20030124,Australian Open,QF,,Rod Laver Arena,Hard,,3,0,lilacaramels
 20030122-W-Australian_Open-QF-Anastasia_Myskina-Kim_Clijsters,Anastasia Myskina,Kim Clijsters,R,R,20030122,Australian Open,QF,,,Hard,,3,0,chsv
 20030119-W-Australian_Open-R16-Justine_Henin-Lindsay_Davenport,Justine Henin,Lindsay Davenport,R,R,20030119,Australian Open,R16,,,Hard,,3,0,chsv
 20030110-W-Sydney-SF-Kim_Clijsters-Justine_Henin,Kim Clijsters,Justine Henin,R,R,20030110,Sydney,SF,,,Hard,Roland Herfel,3,1,chsv
 20021110-W-WTA_Tour_Championships-QF-Monica_Seles-Venus_Williams,Monica Seles,Venus Williams,L,R,20021110,WTA Tour Championships,QF,,,Hard,,3,1,Isaac
 20021107-W-WTA_Tour_Championships-R16-Jelena_Dokic-Anastasia_Myskina,Jelena Dokic,Anastasia Myskina,R,R,20021107,WTA Tour Championships,R16,,Los Angeles,Hard,Lynn Welch,3,1,tsitsi
+20021019-W-Zurich-SF-Justine_Henin-Lindsay_Davenport,Justine Henin,Lindsay Davenport,R,R,20021019,Zurich,SF,,,Hard,Enric Molina,3,1,chsv
 20021013-W-Filderstadt-F-Kim_Clijsters-Daniela_Hantuchova,Kim Clijsters,Daniela Hantuchova,R,R,20021013,Filderstadt,F,,,Hard,,3,1,chsv
 20021010-W-Filderstadt-R16-Martina_Hingis-Elena_Dementieva,Martina Hingis,Elena Dementieva,R,R,20021010,Filderstadt,R16,,,Hard,,3,1,chsv
 20020828-W-US_Open-R64-Elena_Bovina-Jelena_Dokic,Elena Bovina,Jelena Dokic,R,R,20020828,US Open,R64,,,Hard,,3,1,chsv
@@ -4067,10 +4211,15 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20010708-W-Wimbledon-F-Venus_Williams-Justine_Henin,Venus Williams,Justine Henin,R,R,20010708,Wimbledon,F,2:00 pm,Centre,Grass,Harvey (Tabor),3,0,Edo
 20010609-W-Roland_Garros-F-Jennifer_Capriati-Kim_Clijsters,Jennifer Capriati,Kim Clijsters,R,R,20010609,Roland Garros,F,3:00 pm,Philippe Chatrier,Clay,Sandra De Jenken,3,0,Edo
 20010505-W-Hamburg-SF-Venus_Williams-Jelena_Dokic,Venus Williams,Jelena Dokic,R,R,20010505,Hamburg,SF,,Am Rothenbaum,Clay,Harald Schaeffer,3,1,ojustino
+20010420-W-Charleston-QF-Jennifer_Capriati-Elena_Likhovtseva,Jennifer Capriati,Elena Likhovtseva,R,R,20010420,Charleston,QF,,,Clay,Denis Overberg,3,1,chsv
 20010331-W-Miami-F-Jennifer_Capriati-Venus_Williams,Jennifer Capriati,Venus Williams,R,R,20010331,Miami,F,,Stadium,Hard,,3,1,ojustino
 20010316-W-Indian_Wells-SF-Martina_Hingis-Kim_Clijsters,Martina Hingis,Kim Clijsters,R,R,20010316,Indian Wells,SF,,,Hard,,3,1,chsv
+20010209-W-Paris-QF-Anna_Kournikova-Amelie_Mauresmo,Anna Kournikova,Amelie Mauresmo,R,R,20010209,Paris,QF,,,Hard,,3,1,chsv
+20010204-W-Tokyo-F-Martina_Hingis-Lindsay_Davenport,Martina Hingis,Lindsay Davenport,R,R,20010204,Tokyo,F,,,Hard,,3,1,chsv
 20010127-W-Australian_Open-F-Martina_Hingis-Jennifer_Capriati,Martina Hingis,Jennifer Capriati,R,R,20010127,Australian Open,F,3:00 PM,Rod Laver Arena,Hard,,3,0,Edo
 20010124-W-Australian_Open-QF-Serena_Williams-Martina_Hingis,Serena Williams,Martina Hingis,R,R,20010124,Australian Open,QF,,Rod Laver Arena,Hard,Leanne White,3,0,ojustino
+20010123-W-Australian_Open-QF-Anna_Kournikova-Lindsay_Davenport,Anna Kournikova,Lindsay Davenport,R,R,20010123,Australian Open,QF,,,Hard,,3,0,chsv
+20001122-W-Fed_Cup_World_Group_SF-RR-Kim_Clijsters-Lindsay_Davenport,Kim Clijsters,Lindsay Davenport,R,R,20001122,Fed Cup World Group SF,RR,,,Hard,,3,0,chsv
 20001118-W-WTA_Tour_Championships-SF-Monica_Seles-Elena_Dementieva,Monica Seles,Elena Dementieva,L,R,20001118,WTA Tour Championships,SF,,,Hard,,3,0,chsv
 20001118-W-WTA_Tour_Championships-SF-Martina_Hingis-Anna_Kournikova,Martina Hingis,Anna Kournikova,R,R,20001118,WTA Tour Championships,SF,,,Hard,,3,1,chsv
 20000928-W-Olympics-F-Elena_Dementieva-Venus_Williams,Elena Dementieva,Venus Williams,R,R,20000928,Olympics,F,,NSW Tennis Centre Stadium,Hard,Jane Harvey,3,0,ojustino
@@ -4089,7 +4238,9 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 20000317-W-Indian_Wells-QF-Martina_Hingis-Monica_Seles,Martina Hingis,Monica Seles,R,L,20000317,Indian Wells,QF,,,Hard,,3,1,Isaac
 20000220-W-Hanover-F-Serena_Williams-Denisa_Chladkova,Serena Williams,Denisa Chladkova,R,R,20000220,Hanover,F,,,Hard,Anne Lasserre-Ullrich,3,1,ojustino
 20000129-W-Australian_Open-F-Martina_Hingis-Lindsay_Davenport,Martina Hingis,Lindsay Davenport,R,R,20000129,Australian Open,F,3:00 PM,Rod Laver Arena,Hard,,3,0,Edo
+20000119-W-Australian_Open-R64-Marissa_Irvin-Lindsay_Davenport,Marissa Irvin,Lindsay Davenport,R,R,20000119,Australian Open,R64,,,Hard,Leanne White,3,0,lilacaramels
 20000117-W-Australian_Open-R64-Martina_Hingis-Justine_Henin,Martina Hingis,Justine Henin,R,R,20000117,Australian Open,R64,,,Hard,,3,1,Isaac
+19991114-W-Philadelphia-F-Martina_Hingis-Lindsay_Davenport,Martina Hingis,Lindsay Davenport,R,R,19991114,Philadelphia,F,,,Hard,,3,1,chsv
 19991101-W-Leipzig-R16-Sandrine_Testud-Anna_Kournikova,Sandrine Testud,Anna Kournikova,R,R,19991101,Leipzig,R16,,,Hard,,3,1,Isaac
 19990919-W-Fed_Cup_World_Group_F-RR-Venus_Williams-Elena_Dementieva,Venus Williams,Elena Dementieva,R,R,19990919,Fed Cup World Group F,RR,,,Hard,,3,1,chsv
 19990909-W-US_Open-SF-Serena_Williams-Lindsay_Davenport,Serena Williams,Lindsay Davenport,R,R,19990909,US Open,SF,,Arthur Ashe Stadium,Hard,Lynn Welch,3,1,tsitsi
@@ -4107,6 +4258,8 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 19990128-W-Australian_Open-SF-Amelie_Mauresmo-Lindsay_Davenport,Amelie Mauresmo,Lindsay Davenport,R,R,19990128,Australian Open,SF,,Centre,Hard,Fiona Edwards,3,0,tsitsi
 19990127-W-Australian_Open-QF-Monica_Seles-Steffi_Graf,Monica Seles,Steffi Graf,L,R,19990127,Australian Open,QF,,,Hard,Laura Ceccarelli,3,1,Isaac
 19990127-W-Australian_Open-QF-Martina_Hingis-Mary_Pierce,Martina Hingis,Mary Pierce,R,R,19990127,Australian Open,QF,,,Hard,,3,1,Isaac
+19990126-W-Australian_Open-R16-Mary_Pierce-Anna_Kournikova,Mary Pierce,Anna Kournikova,R,R,19990126,Australian Open,R16,,,Hard,,3,1,chsv
+19990117-W-Sydney-F-Martina_Hingis-Lindsay_Davenport,Martina Hingis,Lindsay Davenport,R,R,19990117,Sydney,F,,,Hard,,3,1,chsv
 19990111-W-Sydney-R16-Serena_Williams-Steffi_Graf,Serena Williams,Steffi Graf,R,R,19990111,Sydney,R16,,Centre,Hard,Fiona Edwards,3,1,MaGav
 19990108-W-Hong_Kong-SF-Serena_Williams-Steffi_Graf,Serena Williams,Steffi Graf,R,R,19990108,Hong Kong,SF,9pm,Centre,Hard,,3,1,Edo
 19981121-W-WTA_Tour_Championships-SF-Lindsay_Davenport-Steffi_Graf,Lindsay Davenport,Steffi Graf,R,R,19981121,WTA Tour Championships,SF,,Centre,Hard,Anne Lasserre-Ullrich,3,1,tsitsi
@@ -4127,10 +4280,15 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 19980121-W-Australian_Open-R64-Serena_Williams-Venus_Williams,Serena Williams,Venus Williams,R,R,19980121,Australian Open,R64,,Centre,Hard,Jane Harvey,3,0,ojustino
 19970906-W-US_Open-SF-Martina_Hingis-Lindsay_Davenport,Martina Hingis,Lindsay Davenport,R,R,19970906,US Open,SF,1pm,Ashe,Hard,,3,1,Edo
 19970906-W-US_Open-F-Venus_Williams-Martina_Hingis,Venus Williams,Martina Hingis,R,R,19970906,US Open,F,3:00 PM,Ashe,Hard,Alison Lang,3,1,Edo
+19970825-W-US_Open-R128-Mary_Pierce-Gigi_Fernandez,Mary Pierce,Gigi Fernandez,R,R,19970825,US Open,R128,,,Hard,,3,1,chsv
 19970824-W-Atlanta-F-Sandrine_Testud-Lindsay_Davenport,Sandrine Testud,Lindsay Davenport,R,R,19970824,Atlanta,F,,,Hard,Anne Lasserre-Ullrich,3,1,chsv
+19970727-W-Stanford-F-Martina_Hingis-Conchita_Martinez,Martina Hingis,Conchita Martinez,R,R,19970727,Stanford,F,,,Hard,,3,1,chsv
 19970705-W-Wimbledon-F-Martina_Hingis-Jana_Novotna,Martina Hingis,Jana Novotna,R,R,19970705,Wimbledon,F,2:00 PM,Centre,Grass,Jeremy Shales,3,0,Edo
 19970704-W-Wimbledon-SF-Martina_Hingis-Anna_Kournikova,Martina Hingis,Anna Kournikova,R,R,19970704,Wimbledon,SF,12am,Centre,Grass,A woman,3,0,Edo
 19970607-W-Roland_Garros-F-Martina_Hingis-Iva_Majoli,Martina Hingis,Iva Majoli,R,R,19970607,Roland Garros,F,2:00 PM,Centre,Clay,,3,0,Edo
+19970603-W-Roland_Garros-QF-Martina_Hingis-Arantxa_Sanchez_Vicario,Martina Hingis,Arantxa Sanchez Vicario,R,R,19970603,Roland Garros,QF,,,Clay,Jorge Dias,3,0,chsv
+19970528-W-Roland_Garros-R64-Steffi_Graf-Amelie_Mauresmo,Steffi Graf,Amelie Mauresmo,R,R,19970528,Roland Garros,R64,,,Clay,,3,1,chsv
+19970518-W-Berlin-F-Mary_Pierce-Mary_Joe_Fernandez,Mary Pierce,Mary Joe Fernandez,R,R,19970518,Berlin,F,,,Clay,John Frame,3,1,lilacaramels
 19970430-W-Hamburg-R16-Barbara_Schett-Anke_Huber,Barbara Schett,Anke Huber,R,R,19970430,Hamburg,R16,,,Clay,,3,1,chsv
 19970125-W-Australian_Open-F-Martina_Hingis-Mary_Pierce,Martina Hingis,Mary Pierce,R,R,19970125,Australian Open,F,,,Hard,,3,1,Isaac
 19970123-W-Australian_Open-SF-Mary_Pierce-Amanda_Coetzer,Mary Pierce,Amanda Coetzer,R,R,19970123,Australian Open,SF,,Centre,Hard,,3,0,ojustino
@@ -4151,7 +4309,9 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 19950828-W-US_Open-QF-Steffi_Graf-Amy_Frazier,Steffi Graf,Amy Frazier,R,R,19950828,US Open,QF,,,Hard,Joan Vormbaum,3,1,Isaac
 19950708-W-Wimbledon-F-Steffi_Graf-Arantxa_Sanchez_Vicario,Steffi Graf,Arantxa Sanchez Vicario,R,R,19950708,Wimbledon,F,2:00 pm,Centre,Grass,Jane Tabor,3,0,Edo
 19950610-W-Roland_Garros-F-Steffi_Graf-Arantxa_Sanchez_Vicario,Steffi Graf,Arantxa Sanchez Vicario,R,R,19950610,Roland Garros,F,2:00 PM,Philippe Chatrier,Clay,Patrick Verel,3,0,Edo
+19950521-W-Berlin-F-Magdalena_Maleeva-Arantxa_Sanchez_Vicario,Magdalena Maleeva,Arantxa Sanchez Vicario,R,R,19950521,Berlin,F,,,Clay,Jane Tabor,3,1,lilacaramels
 19950416-W-Houston-F-Steffi_Graf-Asa_Carlsson,Steffi Graf,Asa Carlsson,R,R,19950416,Houston,F,3pm,Centre,Clay,,3,1,Edo
+19950402-W-Hilton_Head-F-Conchita_Martinez-Magdalena_Maleeva,Conchita Martinez,Magdalena Maleeva,R,R,19950402,Hilton Head,F,,,Clay,Joan Vormbaum,3,1,lilacaramels
 19950219-W-Paris-F-Steffi_Graf-Mary_Pierce,Steffi Graf,Mary Pierce,R,R,19950219,Paris,F,3pm,Centre,Hard,,3,1,Edo
 19950128-W-Australian_Open-F-Mary_Pierce-Arantxa_Sanchez_Vicario,Mary Pierce,Arantxa Sanchez Vicario,R,R,19950128,Australian Open,F,3:00 PM,Centre,Hard,,3,0,Edo
 19950126-W-Australian_Open-SF-Mary_Pierce-Conchita_Martinez,Mary Pierce,Conchita Martinez,R,R,19950126,Australian Open,SF,,Centre,Hard,,3,0,tsitsi
@@ -4162,6 +4322,7 @@ match_id,Player 1,Player 2,Pl 1 hand,Pl 2 hand,Date,Tournament,Round,Time,Court,
 19940702-W-Wimbledon-F-Conchita_Martinez-Martina_Navratilova,Conchita Martinez,Martina Navratilova,R,L,19940702,Wimbledon,F,2:00 pm,Centre,Grass,Craven,3,0,Edo
 19940605-W-Roland_Garros-F-Mary_Pierce-Arantxa_Sanchez_Vicario,Mary Pierce,Arantxa Sanchez Vicario,R,R,19940605,Roland Garros,F,1pm,Chatrier,Clay,Fabrice Chouquet,3,0,Edo
 19940408-W-Amelia_Island-QF-Mary_Pierce-Gabriela_Sabatini,Mary Pierce,Gabriela Sabatini,R,R,19940408,Amelia Island,QF,,,Clay,Sylvia Watts,3,1,ojustino
+19940403-W-Hilton_Head-F-Conchita_Martinez-Natalia_Zvereva,Conchita Martinez,Natalia Zvereva,R,R,19940403,Hilton Head,F,,,Clay,Keith Crossland,3,1,lilacaramels
 19940227-W-Indian_Wells-F-Steffi_Graf-Amanda_Coetzer,Steffi Graf,Amanda Coetzer,R,R,19940227,Indian Wells,F,3pm,Centre,Hard,,3,1,Edo
 19940128-W-Australian_Open-F-Steffi_Graf-Arantxa_Sanchez_Vicario,Steffi Graf,Arantxa Sanchez Vicario,R,R,19940128,Australian Open,F,3:00 PM,Centre,Hard,,3,0,Edo
 19940127-W-Australian_Open-SF-Steffi_Graf-Kimiko_Date_Krumm,Steffi Graf,Kimiko Date Krumm,R,R,19940127,Australian Open,SF,,,Hard,Jane Tabor,3,0,Isaac
